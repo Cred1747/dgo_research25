@@ -1,0 +1,23 @@
+Data license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The files in data/, networks/, figures/ and provenance/ are licensed under
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt them for any purpose, including commercially, as long as
+you give appropriate credit, link to the license and say if you made changes.
+Please credit them by citing the repository as shown under "How to cite" in
+README.md.
+
+Sources the data builds on, which keep their own terms:
+- Digital Government Reference Library (DGRL): open access; please also cite
+  Viale Pereira, G., Parycek, P., Scholl, H. J. (2025). The Digital Government
+  Reference Library (DGRL). https://www.donau-uni.ac.at/dgrl
+- OpenAlex, ROR and DBLP: released under CC0 (public domain). Crossref metadata:
+  free to reuse without restriction.
+- Natural Earth country outlines (used by the maps): public domain.
+
+The files hold bibliographic facts (titles, author names, years, DOIs and
+affiliations) plus our own coding of topics, countries and networks. They contain
+no abstracts or full text of the papers, which remain with their publishers.
+The code is licensed separately under the MIT License; see LICENSE.

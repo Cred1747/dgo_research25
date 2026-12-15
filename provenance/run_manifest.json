@@ -1,0 +1,481 @@
+{
+ "run_started": "2026-12-15T13:21:32",
+ "run_finished": "2026-12-15T13:24:08",
+ "refresh_api": false,
+ "api_cache_responses": 839,
+ "fetched_live_not_in_cache": [],
+ "packages": {
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "rapidfuzz": "3.14.6",
+  "networkx": "3.7",
+  "lxml": "6.2.1",
+  "matplotlib": "3.10.0",
+  "adjustText": "1.4.0",
+  "sentence-transformers": "5.7.0",
+  "pycountry-convert": "0.7.2",
+  "requests": "2.34.2"
+ },
+ "manual_decisions": {
+  "false_match_titles": [
+   "teleworking in times of covid"
+  ],
+  "title_fix": {
+   "135": "BPMapping and UMM in Business Process Modeling for e-Government Processes",
+   "244": "Laying the Foundations for Public Participation and Value Advocacy: Interaction Design for a Large Scale Urban Simulation",
+   "495": "What should government agencies do with information that is relevant for citizens?",
+   "661": "Data-centric workflows in government: a new avenue of research?"
+  },
+  "wrong_institutions": {
+   "808 I4210146271": "Jinan University, Lebanon: the paper says \"Jinan Univwrsity\", the Jinan University in China",
+   "808 I34949971": "University of Jinan: a second wrong guess for the same misspelled line",
+   "563 I4210116846": "European Association of Social Psychology (Germany): \"EAESP/FGV, Brazil\" is the Sao Paulo business school",
+   "710 I2800387288": "European Commission, Belgium: the paper gives the Joint Research Centre in Italy"
+  },
+  "institution_fixes": {
+   "280 I4210087310": [
+    "Netherlands Red Cross",
+    "NL"
+   ],
+   "341 I184564680": [
+    "Inter-American Development Bank (Brazil office)",
+    "BR"
+   ],
+   "82 I2801364140": [
+    "European Journalism Centre",
+    "BE"
+   ]
+  },
+  "manual_same_pairs": [
+   [
+    "Gianluca Carlo Misuraca",
+    "Gianluca C. Misuraca"
+   ],
+   [
+    "M. Ku / Minyoung Ku",
+    "Minyoung Ku"
+   ],
+   [
+    "S.Y.W. Su",
+    "Stanley Y. W. Su"
+   ],
+   [
+    "Sahng-Yoon Kim",
+    "Sahng Yoon Kim"
+   ]
+  ],
+  "phases": [
+   [
+    2000,
+    2005,
+    "NSF PI meetings"
+   ],
+   [
+    2006,
+    2012,
+    "DGS of North America"
+   ],
+   [
+    2013,
+    2024,
+    "Digital Government Society"
+   ]
+  ]
+ },
+ "inputs": [
+  {
+   "path": "inputs/dgrl_topics_k10.csv",
+   "exists": true,
+   "md5": "a92cd1e79e96a907e7530e06c31c27c6",
+   "bytes": 2254265,
+   "rows": 812
+  },
+  {
+   "path": "inputs/dgrl_topics_k15.csv",
+   "exists": true,
+   "md5": "7f2f9f0eba78222fe5512a5977201398",
+   "bytes": 2256504,
+   "rows": 812
+  },
+  {
+   "path": "inputs/dgrl_embeddings.npy",
+   "exists": true,
+   "md5": "58aba34e5e2b404b8f226134ff24387a",
+   "bytes": 1247360
+  },
+  {
+   "path": "inputs/openalex_matches_cache.json",
+   "exists": true,
+   "md5": "019c50ae52c2e5e57b809a4a3005c826",
+   "bytes": 976957
+  },
+  {
+   "path": "inputs/openalex_authorships.csv",
+   "exists": true,
+   "md5": "ef8cf59b145f942079321168a94be288",
+   "bytes": 259506,
+   "rows": 2025
+  },
+  {
+   "path": "inputs/manual_lookups_log.csv",
+   "exists": true,
+   "md5": "c683703ca525f791b50d8bc6f7666d4a",
+   "bytes": 33829,
+   "rows": 24
+  },
+  {
+   "path": "inputs/affiliation_lookups_log.csv",
+   "exists": true,
+   "md5": "a07244f54614f701808ca96a96e7ad7f",
+   "bytes": 10126,
+   "rows": 36
+  },
+  {
+   "path": "inputs/web_affiliation_lookups_2026-11-19.csv",
+   "exists": true,
+   "md5": "1987aeeaf45f8ddd0bfa1e4348f5e517",
+   "bytes": 94610,
+   "rows": 310
+  },
+  {
+   "path": "inputs/coauthor_affiliation_lookups_2026-11-20.csv",
+   "exists": true,
+   "md5": "cbe0c17c5bb71552f27bd28546031939",
+   "bytes": 69600,
+   "rows": 231
+  },
+  {
+   "path": "inputs/paper_links_extra.csv",
+   "exists": true,
+   "md5": "f7ade7b0946446bf049b4274756ca2c1",
+   "bytes": 9285,
+   "rows": 37
+  }
+ ],
+ "outputs": [
+  {
+   "path": "api_cache.json",
+   "exists": true,
+   "md5": "9d5c5c87eaf79e3bd1bcde5fe9f668f7",
+   "bytes": 3854285
+  },
+  {
+   "path": "ror_affiliation_cache.json",
+   "exists": true,
+   "md5": "95c188d9b0e8a2c7bc2585a880381e17",
+   "bytes": 29063
+  },
+  {
+   "path": "dblp/dblp_dgo_records.json",
+   "exists": true,
+   "md5": "ae8bbf556b8a386347ba67d0ababeafc",
+   "bytes": 880783
+  },
+  {
+   "path": "geo/ne_110m_admin_0_countries.geojson",
+   "exists": true,
+   "md5": "21abb20e7c74fc0c66b8dd955f8f7f73",
+   "bytes": 838726
+  },
+  {
+   "path": "affiliations.csv",
+   "exists": true,
+   "md5": "26e7664dc450a6b16345dada042919c7",
+   "bytes": 178167,
+   "rows": 812
+  },
+  {
+   "path": "still_missing_for_manual_entry.csv",
+   "exists": true,
+   "md5": "8eb7bc24c89d502eaa6c089b67aa4a72",
+   "bytes": 48720,
+   "rows": 131
+  },
+  {
+   "path": "abstracts_backfill.csv",
+   "exists": true,
+   "md5": "f357f984ac9c626c445ac1e3058458d5",
+   "bytes": 29412,
+   "rows": 43
+  },
+  {
+   "path": "still_missing_abstracts.csv",
+   "exists": true,
+   "md5": "cb89b9fc4b9d2aece315adbf40485872",
+   "bytes": 2649,
+   "rows": 22
+  },
+  {
+   "path": "affiliation_lookups_combined.csv",
+   "exists": true,
+   "md5": "41c4e7746197ad99596e7075733edf4c",
+   "bytes": 173864,
+   "rows": 577
+  },
+  {
+   "path": "dgrl_master_k10.csv",
+   "exists": true,
+   "md5": "491bdaf4b33b7ba8e0f19350f865500f",
+   "bytes": 4461572,
+   "rows": 812
+  },
+  {
+   "path": "dgrl_master_k15.csv",
+   "exists": true,
+   "md5": "5650d53e2e00c570008aa215aeb82ff6",
+   "bytes": 4463811,
+   "rows": 812
+  },
+  {
+   "path": "dgrl_master.csv",
+   "exists": true,
+   "md5": "1287204d846062295abd05d5bb5be751",
+   "bytes": 4557094,
+   "rows": 812
+  },
+  {
+   "path": "key_numbers_by_phase.csv",
+   "exists": true,
+   "md5": "89d980dab82a3d3e552c33868c22500c",
+   "bytes": 368,
+   "rows": 3
+  },
+  {
+   "path": "authorships_stage1.csv",
+   "exists": true,
+   "md5": "0075a13270c5040bf47ce91c9f24f8b9",
+   "bytes": 237879,
+   "rows": 2078
+  },
+  {
+   "path": "dblp_author_matches.csv",
+   "exists": true,
+   "md5": "4e2dc677e206d7d4df6a2a889b0593c8",
+   "bytes": 20645,
+   "rows": 95
+  },
+  {
+   "path": "name_only_relinked.csv",
+   "exists": true,
+   "md5": "5e15aee36d2db4004450eb868355c035",
+   "bytes": 308,
+   "rows": 4
+  },
+  {
+   "path": "authorships_raw.csv",
+   "exists": true,
+   "md5": "055321feecd38f867331331424bdb268",
+   "bytes": 314420,
+   "rows": 2465
+  },
+  {
+   "path": "authorships.csv",
+   "exists": true,
+   "md5": "a45763dd4bc801c147c1946613ed0711",
+   "bytes": 344555,
+   "rows": 2464
+  },
+  {
+   "path": "gephi/duplicate_author_decisions.csv",
+   "exists": true,
+   "md5": "d9ea741687cd624f04a4f91bee8a2b18",
+   "bytes": 7740,
+   "rows": 72
+  },
+  {
+   "path": "gephi/author_merges.csv",
+   "exists": true,
+   "md5": "b903bef50f4480070f91c60ccc469aba",
+   "bytes": 378,
+   "rows": 15
+  },
+  {
+   "path": "network_missing_papers.csv",
+   "exists": true,
+   "md5": "bf6494fd469c30a3ee1cf4fcc4fb00dd",
+   "bytes": 30,
+   "rows": 0
+  },
+  {
+   "path": "author_location_recovery_log.csv",
+   "exists": true,
+   "md5": "2d4b950613a48ad70ba318b196ca159d",
+   "bytes": 4810,
+   "rows": 191
+  },
+  {
+   "path": "gephi/coauthorship_nodes.csv",
+   "exists": true,
+   "md5": "025761aca35a39c445c66bb3a351f079",
+   "bytes": 190543,
+   "rows": 1491
+  },
+  {
+   "path": "gephi/coauthorship_edges.csv",
+   "exists": true,
+   "md5": "a087f0f8b7cb8ee89541b7b483c48fff",
+   "bytes": 155075,
+   "rows": 3247
+  },
+  {
+   "path": "gephi/coauthorship_network.gexf",
+   "exists": true,
+   "md5": "c4585150d283e1a5d26db94ec9baeaa2",
+   "bytes": 1489374
+  },
+  {
+   "path": "gephi/coauthorship_network_2000_2005.gexf",
+   "exists": true,
+   "md5": "2d1c9f5731f2b43db88ef8f2272b1e46",
+   "bytes": 285252
+  },
+  {
+   "path": "gephi/coauthorship_network_2000_2012.gexf",
+   "exists": true,
+   "md5": "9d536aeee1c9373fa36417903ca635aa",
+   "bytes": 582228
+  },
+  {
+   "path": "gephi/country_nodes.csv",
+   "exists": true,
+   "md5": "dfabd9fc31c8b220e51d6f20db261769",
+   "bytes": 1428,
+   "rows": 59
+  },
+  {
+   "path": "gephi/country_edges.csv",
+   "exists": true,
+   "md5": "22cc51f27ba70c06cb949e7015ad4a70",
+   "bytes": 8979,
+   "rows": 180
+  },
+  {
+   "path": "gephi/country_network.gexf",
+   "exists": true,
+   "md5": "520e402dfa4be858baa529b6c836ebc8",
+   "bytes": 54205
+  },
+  {
+   "path": "gephi/institution_nodes.csv",
+   "exists": true,
+   "md5": "7be58dbcdb3ad978d7a9e4b95867172f",
+   "bytes": 43415,
+   "rows": 534
+  },
+  {
+   "path": "gephi/institution_edges.csv",
+   "exists": true,
+   "md5": "61331c7d9ad32876c8c4e85c50c4544a",
+   "bytes": 86022,
+   "rows": 828
+  },
+  {
+   "path": "gephi/institution_network.gexf",
+   "exists": true,
+   "md5": "3ceb6efd93b7d149470766acc73982fd",
+   "bytes": 422080
+  },
+  {
+   "path": "gephi/country_collaboration_map_2000_2005.png",
+   "exists": true,
+   "md5": "b4fd1c88f6336b2995a4e5dfde4f49bf",
+   "bytes": 415937
+  },
+  {
+   "path": "gephi/country_collaboration_map_2000_2012.png",
+   "exists": true,
+   "md5": "6488d16513df6a15cc575aa7d91a2508",
+   "bytes": 493731
+  },
+  {
+   "path": "gephi/country_collaboration_map.png",
+   "exists": true,
+   "md5": "f4deedfd55a0cc4f6a804f571b626a01",
+   "bytes": 761124
+  },
+  {
+   "path": "gephi/country_collaboration_rankings.csv",
+   "exists": true,
+   "md5": "df351dd6643e00545551a7d636427c4f",
+   "bytes": 6246,
+   "rows": 177
+  },
+  {
+   "path": "gephi/country_pair_rankings.csv",
+   "exists": true,
+   "md5": "84485e77dc1226e25ebcfb4053cceae6",
+   "bytes": 5984,
+   "rows": 297
+  },
+  {
+   "path": "gephi/country_collaboration_map.html",
+   "exists": true,
+   "md5": "f3ad26211ec797a0fe47702d4338d256",
+   "bytes": 485100
+  },
+  {
+   "path": "figures/Figure1_all_authors.png",
+   "exists": true,
+   "md5": "2c4e5e2b1165142782317696ade34115",
+   "bytes": 198973
+  },
+  {
+   "path": "figures/Figure1_all_authors_data.csv",
+   "exists": true,
+   "md5": "72835232a55ab82fb5ab72ebccaafdf6",
+   "bytes": 1521,
+   "rows": 53
+  },
+  {
+   "path": "figures/Figure1_all_authors_by_phase.png",
+   "exists": true,
+   "md5": "ae96b230726fd9d1b566747e614541d0",
+   "bytes": 295394
+  },
+  {
+   "path": "figures/Figure1_all_authors_by_phase_data.csv",
+   "exists": true,
+   "md5": "29109438ceec73fd83f8134e27c2e8e9",
+   "bytes": 2558,
+   "rows": 90
+  },
+  {
+   "path": "figures/Figure1_all_authors_by_phase_percent.png",
+   "exists": true,
+   "md5": "96feaf7cb030af43b47ea71468bbe67e",
+   "bytes": 376768
+  },
+  {
+   "path": "figures/Figure1_all_authors_by_phase_percent_data.csv",
+   "exists": true,
+   "md5": "29109438ceec73fd83f8134e27c2e8e9",
+   "bytes": 2558,
+   "rows": 90
+  },
+  {
+   "path": "figures/table1_by_period.csv",
+   "exists": true,
+   "md5": "9f7f12e8fa860635b2d53d242195da00",
+   "bytes": 166,
+   "rows": 5
+  },
+  {
+   "path": "figures/papers_per_author_by_period.csv",
+   "exists": true,
+   "md5": "c0da9d5c1823e57536c25d9991f1ff49",
+   "bytes": 419,
+   "rows": 8
+  }
+ ],
+ "headline": {
+  "papers": 812,
+  "papers_with_abstract": 810,
+  "papers_with_affiliation_country": 812,
+  "papers_in_coauthor_network": 812,
+  "papers_with_author_level_location": 812,
+  "authors": 1491,
+  "coauthor_links": 3247,
+  "largest_connected_group": 396,
+  "papers_moved_topic_k10": 12
+ }
+}

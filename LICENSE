@@ -2,10 +2,6 @@ MIT License
 
 Copyright (c) 2026 Christopher Reddish
 
-This license covers the code in this repository: the notebooks in code/ and the
-atlas page (index.html). The data, networks, figures and provenance files are
-licensed separately under CC BY 4.0; see DATA_LICENSE.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights

@@ -1,6 +1,6 @@
 {
- "run_started": "2026-12-15T13:21:32",
- "run_finished": "2026-12-15T13:24:08",
+ "run_started": "2026-12-16T16:13:15",
+ "run_finished": "2026-12-16T16:15:24",
  "refresh_api": false,
  "api_cache_responses": 839,
  "fetched_live_not_in_cache": [],
@@ -62,8 +62,50 @@
    [
     "Sahng-Yoon Kim",
     "Sahng Yoon Kim"
+   ],
+   [
+    "Franti\u0161ek Brabec",
+    "Franti\u0161sek Brabec"
+   ],
+   [
+    "Hao Chen",
+    "Hsinchun Chen"
    ]
   ],
+  "manual_relinks": {
+   "name:zhang_j": [
+    "A5100345333",
+    "Jing Zhang: Clark University on both records; shared co-author Yue Gao"
+   ],
+   "name:chavez_j": [
+    "A5029873491",
+    "J. Patricia Munoz-Chavez: same university in Mexico on both records; shared co-author David Valle-Cruz"
+   ],
+   "name:meyerhoffnielsen_m": [
+    "A5020831234",
+    "Morten Meyerhoff Nielsen: United Nations University (Guimaraes) on both records"
+   ],
+   "name:tan_y": [
+    "A5035799603",
+    "Yao-Hua Tan: Delft University of Technology on both records; shared co-authors Marijn Janssen, Nitesh Bharosa"
+   ],
+   "name:reyes_d": [
+    "A5067880392",
+    "Dolores E. Luna-Reyes: Universidad de las Americas Puebla on both records; shared co-author Sergio Picazo-Vela"
+   ],
+   "name:gasco_m": [
+    "A5059790477",
+    "Mila Gasco-Hernandez: University at Albany on both records"
+   ],
+   "name:freitas_j": [
+    "name:lheureuxdefreitas_j",
+    "Jorge Lheureux-De-Freitas: PUCRS on both records (both listed by name only)"
+   ],
+   "name:burke_b": [
+    "A5090198630",
+    "G. Brian Burke: Center for Technology in Government, University at Albany, on all records"
+   ]
+  },
   "phases": [
    [
     2000,
@@ -236,16 +278,16 @@
   {
    "path": "key_numbers_by_phase.csv",
    "exists": true,
-   "md5": "89d980dab82a3d3e552c33868c22500c",
+   "md5": "932b4bcb8e7121efa5e08933602a2fd7",
    "bytes": 368,
    "rows": 3
   },
   {
    "path": "authorships_stage1.csv",
    "exists": true,
-   "md5": "0075a13270c5040bf47ce91c9f24f8b9",
-   "bytes": 237879,
-   "rows": 2078
+   "md5": "373b55e6ac0529ce8b17a00ab23c2417",
+   "bytes": 249478,
+   "rows": 2163
   },
   {
    "path": "dblp_author_matches.csv",
@@ -257,37 +299,37 @@
   {
    "path": "name_only_relinked.csv",
    "exists": true,
-   "md5": "5e15aee36d2db4004450eb868355c035",
-   "bytes": 308,
-   "rows": 4
+   "md5": "922b57b5be33db550878aa23356c8ea0",
+   "bytes": 960,
+   "rows": 14
   },
   {
    "path": "authorships_raw.csv",
    "exists": true,
-   "md5": "055321feecd38f867331331424bdb268",
-   "bytes": 314420,
-   "rows": 2465
+   "md5": "968fceba8ca381cc1076474b4b8aa639",
+   "bytes": 324094,
+   "rows": 2528
   },
   {
    "path": "authorships.csv",
    "exists": true,
-   "md5": "a45763dd4bc801c147c1946613ed0711",
-   "bytes": 344555,
-   "rows": 2464
+   "md5": "af58b694d37adb1cca95cdab8946738e",
+   "bytes": 355100,
+   "rows": 2527
   },
   {
    "path": "gephi/duplicate_author_decisions.csv",
    "exists": true,
-   "md5": "d9ea741687cd624f04a4f91bee8a2b18",
-   "bytes": 7740,
+   "md5": "d493dcd2ecc4c68e70e6feabc3833fab",
+   "bytes": 7746,
    "rows": 72
   },
   {
    "path": "gephi/author_merges.csv",
    "exists": true,
-   "md5": "b903bef50f4480070f91c60ccc469aba",
-   "bytes": 378,
-   "rows": 15
+   "md5": "e9220ff7f815f1815560cb28f1c5da92",
+   "bytes": 426,
+   "rows": 17
   },
   {
    "path": "network_missing_papers.csv",
@@ -306,163 +348,163 @@
   {
    "path": "gephi/coauthorship_nodes.csv",
    "exists": true,
-   "md5": "025761aca35a39c445c66bb3a351f079",
-   "bytes": 190543,
-   "rows": 1491
+   "md5": "d2a87f1d9e14e27d261316d2e6c66d98",
+   "bytes": 196505,
+   "rows": 1537
   },
   {
    "path": "gephi/coauthorship_edges.csv",
    "exists": true,
-   "md5": "a087f0f8b7cb8ee89541b7b483c48fff",
-   "bytes": 155075,
-   "rows": 3247
+   "md5": "f968cdb657b318cd55ee7a526a13e0df",
+   "bytes": 165791,
+   "rows": 3465
   },
   {
    "path": "gephi/coauthorship_network.gexf",
    "exists": true,
-   "md5": "c4585150d283e1a5d26db94ec9baeaa2",
-   "bytes": 1489374
+   "md5": "62dd56fa40e426e707d1a985d59216ba",
+   "bytes": 1561610
   },
   {
    "path": "gephi/coauthorship_network_2000_2005.gexf",
    "exists": true,
-   "md5": "2d1c9f5731f2b43db88ef8f2272b1e46",
-   "bytes": 285252
+   "md5": "ba385807e8fda3b02ffd21d2a57dae62",
+   "bytes": 305836
   },
   {
    "path": "gephi/coauthorship_network_2000_2012.gexf",
    "exists": true,
-   "md5": "9d536aeee1c9373fa36417903ca635aa",
-   "bytes": 582228
+   "md5": "688092c5e2ed2325e1863eeb5495fb9e",
+   "bytes": 616230
   },
   {
    "path": "gephi/country_nodes.csv",
    "exists": true,
-   "md5": "dfabd9fc31c8b220e51d6f20db261769",
+   "md5": "6a408c7895f23e251dca2a07b9b09a04",
    "bytes": 1428,
    "rows": 59
   },
   {
    "path": "gephi/country_edges.csv",
    "exists": true,
-   "md5": "22cc51f27ba70c06cb949e7015ad4a70",
-   "bytes": 8979,
-   "rows": 180
+   "md5": "6ad932176ebc7f5ca75160898bfac422",
+   "bytes": 9078,
+   "rows": 182
   },
   {
    "path": "gephi/country_network.gexf",
    "exists": true,
-   "md5": "520e402dfa4be858baa529b6c836ebc8",
-   "bytes": 54205
+   "md5": "dbc3ef58440008b57e991abcbc514a09",
+   "bytes": 54601
   },
   {
    "path": "gephi/institution_nodes.csv",
    "exists": true,
-   "md5": "7be58dbcdb3ad978d7a9e4b95867172f",
-   "bytes": 43415,
-   "rows": 534
+   "md5": "6eb79bfbcc996c7baf8e5c2a566931c5",
+   "bytes": 43909,
+   "rows": 541
   },
   {
    "path": "gephi/institution_edges.csv",
    "exists": true,
-   "md5": "61331c7d9ad32876c8c4e85c50c4544a",
-   "bytes": 86022,
-   "rows": 828
+   "md5": "e889d61e1c85103e612f54ab5f343e00",
+   "bytes": 87731,
+   "rows": 847
   },
   {
    "path": "gephi/institution_network.gexf",
    "exists": true,
-   "md5": "3ceb6efd93b7d149470766acc73982fd",
-   "bytes": 422080
+   "md5": "c5735c0f9fd4147929426bb52b0361ce",
+   "bytes": 429346
   },
   {
    "path": "gephi/country_collaboration_map_2000_2005.png",
    "exists": true,
-   "md5": "b4fd1c88f6336b2995a4e5dfde4f49bf",
-   "bytes": 415937
+   "md5": "cd177b4db31ed9d57a84121daa174ea9",
+   "bytes": 930377
   },
   {
    "path": "gephi/country_collaboration_map_2000_2012.png",
    "exists": true,
-   "md5": "6488d16513df6a15cc575aa7d91a2508",
-   "bytes": 493731
+   "md5": "9e8be0a147f910134bdacb7af3a546ec",
+   "bytes": 1104715
   },
   {
    "path": "gephi/country_collaboration_map.png",
    "exists": true,
-   "md5": "f4deedfd55a0cc4f6a804f571b626a01",
-   "bytes": 761124
+   "md5": "efb7ce8153137ca8c195cecf576a4f94",
+   "bytes": 1755204
   },
   {
    "path": "gephi/country_collaboration_rankings.csv",
    "exists": true,
-   "md5": "df351dd6643e00545551a7d636427c4f",
-   "bytes": 6246,
+   "md5": "549af74f6a386dfcf5be47b487731e49",
+   "bytes": 6248,
    "rows": 177
   },
   {
    "path": "gephi/country_pair_rankings.csv",
    "exists": true,
-   "md5": "84485e77dc1226e25ebcfb4053cceae6",
-   "bytes": 5984,
-   "rows": 297
+   "md5": "23a54b59d17cc43e205430ffaa833a80",
+   "bytes": 6064,
+   "rows": 301
   },
   {
    "path": "gephi/country_collaboration_map.html",
    "exists": true,
-   "md5": "f3ad26211ec797a0fe47702d4338d256",
-   "bytes": 485100
+   "md5": "beedce34f325c552efe5dda4f57e07ad",
+   "bytes": 487946
   },
   {
    "path": "figures/Figure1_all_authors.png",
    "exists": true,
-   "md5": "2c4e5e2b1165142782317696ade34115",
-   "bytes": 198973
+   "md5": "7150f936c99baaff15e3a1526386635e",
+   "bytes": 197652
   },
   {
    "path": "figures/Figure1_all_authors_data.csv",
    "exists": true,
-   "md5": "72835232a55ab82fb5ab72ebccaafdf6",
-   "bytes": 1521,
+   "md5": "f07edf8740a729c52ebb0e441cbeeb40",
+   "bytes": 1520,
    "rows": 53
   },
   {
    "path": "figures/Figure1_all_authors_by_phase.png",
    "exists": true,
-   "md5": "ae96b230726fd9d1b566747e614541d0",
-   "bytes": 295394
+   "md5": "50e2c6c997ae136a8f93d17033312338",
+   "bytes": 296517
   },
   {
    "path": "figures/Figure1_all_authors_by_phase_data.csv",
    "exists": true,
-   "md5": "29109438ceec73fd83f8134e27c2e8e9",
+   "md5": "1e1452b3987d92ab559c3b3012975256",
    "bytes": 2558,
    "rows": 90
   },
   {
    "path": "figures/Figure1_all_authors_by_phase_percent.png",
    "exists": true,
-   "md5": "96feaf7cb030af43b47ea71468bbe67e",
-   "bytes": 376768
+   "md5": "497cf451c5788b4da6a3e1f0e6691d86",
+   "bytes": 375759
   },
   {
    "path": "figures/Figure1_all_authors_by_phase_percent_data.csv",
    "exists": true,
-   "md5": "29109438ceec73fd83f8134e27c2e8e9",
+   "md5": "1e1452b3987d92ab559c3b3012975256",
    "bytes": 2558,
    "rows": 90
   },
   {
    "path": "figures/table1_by_period.csv",
    "exists": true,
-   "md5": "9f7f12e8fa860635b2d53d242195da00",
+   "md5": "a56a60459762e3b62caedb2f31125b15",
    "bytes": 166,
    "rows": 5
   },
   {
    "path": "figures/papers_per_author_by_period.csv",
    "exists": true,
-   "md5": "c0da9d5c1823e57536c25d9991f1ff49",
+   "md5": "769859b90ab480fa1839f5cfe8a9e607",
    "bytes": 419,
    "rows": 8
   }
@@ -473,9 +515,9 @@
   "papers_with_affiliation_country": 812,
   "papers_in_coauthor_network": 812,
   "papers_with_author_level_location": 812,
-  "authors": 1491,
-  "coauthor_links": 3247,
-  "largest_connected_group": 396,
+  "authors": 1537,
+  "coauthor_links": 3465,
+  "largest_connected_group": 405,
   "papers_moved_topic_k10": 12
  }
 }

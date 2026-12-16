@@ -11,8 +11,8 @@ Data, co-authorship networks and an interactive atlas for the editorial
 ## What this covers
 812 papers from the International Conference on Digital Government Research (dg.o), 2000 to 2024, from the
 DGRL v2.1 dg.o corpus. Every paper has author affiliations and every author has a country.
-The co-authorship network includes all 812 papers: 1,491 unique authors, 2,464 authorships and 3,247 co-author links.
-Authors come from 59 countries (45 in 2020 to 2024) and 534 institutions.
+The co-authorship network includes all 812 papers: 1,537 unique authors, 2,527 authorships and 3,465 co-author links.
+Authors come from 59 countries (45 in 2020 to 2024) and 541 institutions.
 Topics come from a BERTopic model with 10 topics.
 
 ## Folders

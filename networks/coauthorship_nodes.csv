@@ -28,7 +28,7 @@ A5003166877,Ana Carla Bittencourt Reis,1,2021,2021,BR,Universidade de Brasília,
 A5003181544,J. Fortes,2,2004,2007,US,University of Florida,Data Science and predictive analytics in government,openalex,2000-2005
 A5003199159,Jamaliah Said,1,2023,2023,MY,Universiti Teknologi MARA,Blockchain and innovation,openalex,2013-2024
 A5003233807,Mate Kovacs,2,2024,2024,JP,Ritsumeikan University,Data Science and predictive analytics in government,openalex,2013-2024
-A5003262238,A  Matsunaga,2,2004,2007,US,University of Florida,Data Science and predictive analytics in government,openalex,2000-2005
+A5003262238,A. Matsunaga,2,2004,2007,US,University of Florida,Data Science and predictive analytics in government,openalex,2000-2005
 A5003376719,Cigdem Akkaya,1,2019,2019,DE,Technical University of Munich,AI and algorithmic policy making,openalex,2013-2024
 A5003430184,Jiaxin Wu,1,2024,2024,CN,The Hong Kong University of Science and Technology (Guangzhou),e-Participation,openalex,2013-2024
 A5003475331,Rony Medaglia,5,2016,2022,DK,Copenhagen Business School,Digital platforms and digital transformation,openalex,2013-2024
@@ -73,7 +73,7 @@ A5006924688,Hye Seon Yi,1,2019,2019,US,University of South Florida,Open governme
 A5007061872,Alvina Hui Shan Lee,1,2024,2024,SG,Singapore Management University,e-Participation,openalex,2013-2024
 A5007501172,Jesús Viejo-Tardío,1,2021,2021,ES,Universidad Autónoma de Madrid,e-Participation,openalex,2013-2024
 A5007548685,Toshihiro Kuboi,1,2018,2018,US,Institute For Advanced Technology and Public Policy,Data Science and predictive analytics in government,openalex,2013-2024
-A5007905527,C. McSweeney,1,2004,2004,US,North Carolina State University,Data Science and predictive analytics in government,openalex,2000-2005
+A5007905527,C. McSweeney,1,2004,2004,BZ,University of Belize,Data Science and predictive analytics in government,openalex,2000-2005
 A5007944446,Ariel C. Pasini,1,2019,2019,AR,Universidad Nacional de La Plata,Digital platforms and digital transformation,openalex,2013-2024
 A5007961828,Natalina Namie Hirata Girata,1,2014,2014,BR,Governo do Estado de Mato Grosso,"Strategy, governance and collaboration",openalex,2013-2024
 A5008053913,Kincho H. Law,5,2002,2011,US,Stanford University,Data Science and predictive analytics in government,openalex,2000-2005
@@ -88,7 +88,6 @@ A5008816256,Xiaoyi Yerden,2,2021,2021,US,"University at Albany, State University
 A5008976692,Walter Timo de Vries,1,2008,2008,NL,International Institute for Geo-Information Science and Earth Observation,"Strategy, governance and collaboration",openalex,2006-2012
 A5008978076,Kostas Poulis,1,2015,2015,NL,Delft University of Technology,Open government and open data,openalex,2013-2024
 A5009065176,Yen-Chen Huang,1,2024,2024,US,Purdue University West Lafayette,AI and algorithmic policy making,openalex,2013-2024
-A5009105814,Siddarth Krishnan,1,2013,2013,US,Virginia Tech,e-Participation,openalex,2013-2024
 A5009246228,Marita Bjaaland Skjuve,1,2018,2018,NO,SINTEF,Emergency management,openalex,2013-2024
 A5009276619,Charalampos Alexopoulos,7,2020,2024,GR,University of the Aegean,Open government and open data,openalex,2013-2024
 A5009279987,Hsuan-Ta Yu,1,2024,2024,TW,Taipei City Government,Emergency management,openalex,2013-2024
@@ -303,11 +302,10 @@ A5030172902,Steven Luis,1,2008,2008,US,Florida International University,Emergenc
 A5030418555,Patricia Mabel Pesado,1,2019,2019,AR,Universidad Nacional de La Plata,Digital platforms and digital transformation,openalex,2013-2024
 A5030626401,Raphael M. Malyankar,2,2001,2002,US,Arizona State University,Data Science and predictive analytics in government,openalex,2000-2005
 A5030663010,Antonio Cordella,3,2015,2022,GB,London School of Economics and Political Science,Digital platforms and digital transformation,openalex,2013-2024
-A5030687996,Karen Litwin,1,2001,2001,US,MCNC,Open government and open data,openalex,2000-2005
 A5030722863,S.Y.W. Su,2,2004,2007,US,University of Florida,Data Science and predictive analytics in government,openalex,2000-2005
-A5030778501,Raquel Gabrielle Silva Costa De Moraes,1,2023,2023,BR,Escola de Administração de Empresas de São Paulo,Digital platforms and digital transformation,openalex,2013-2024
+A5030778501,Rodrigo Michel De Moraes,1,2023,2023,BR,Escola de Administração de Empresas de São Paulo,Digital platforms and digital transformation,openalex,2013-2024
 A5030870009,Sélinde van Engelenburg,2,2018,2021,NL,Delft University of Technology,Blockchain and innovation,openalex,2013-2024
-A5030886753,Apostol Natsev,1,2011,2011,US,Google (United States),Social media in government,openalex,2006-2012
+A5030886753,Apostol Natsev,1,2011,2011,US,IBM Thomas J. Watson Research Center,Social media in government,openalex,2006-2012
 A5030995528,Björn Johansson,1,2024,2024,SE,Linköping University,Digital platforms and digital transformation,openalex,2013-2024
 A5031173656,Helen K. Liu,6,2016,2024,TW,National Taiwan University,AI and algorithmic policy making,openalex,2013-2024
 A5031247902,Brian H. Nussbaum,1,2018,2018,US,"University at Albany, State University of New York","Strategy, governance and collaboration",openalex,2013-2024
@@ -432,7 +430,6 @@ A5041682105,Eng Lieh Ouh,1,2024,2024,SG,Singapore Management University,e-Partic
 A5041893145,Ignacio Marcovecchio,2,2010,2011,MO,UNU-IIST,"Strategy, governance and collaboration",openalex,2006-2012
 A5041999461,Ruth Lincoln,1,2012,2012,US,"University of Maryland, College Park",Digital platforms and digital transformation,openalex,2006-2012
 A5042046477,Stefan Dedović,1,2022,2022,EE,University of Tartu,"Strategy, governance and collaboration",openalex,2013-2024
-A5042076745,Lindsay C. Sarin,1,2013,2013,US,"University of Maryland, College Park",Open government and open data,openalex,2013-2024
 A5042100842,Fábio Pinheiro dos Santos,1,2018,2018,BR,Pontifícia Universidade Católica do Rio Grande do Sul,Digital platforms and digital transformation,openalex,2013-2024
 A5042231554,Alberto Rascon,1,2010,2010,CH,Bern University of Applied Sciences,Digital platforms and digital transformation,openalex,2006-2012
 A5042364626,Sergio Picazo-Vela,7,2011,2019,MX,Universidad de las Américas Puebla,Digital platforms and digital transformation,openalex,2006-2012
@@ -442,7 +439,7 @@ A5042582652,Luis Terán,1,2024,2024,CH,University of Fribourg,Social media in go
 A5042660605,Maria Booth,1,2024,2024,SE,Linköping University,Digital platforms and digital transformation,openalex,2013-2024
 A5042662093,Luciane de Fátima Silva,1,2024,2024,BR,Universidade Federal de Uberlândia,Digital platforms and digital transformation,openalex,2013-2024
 A5042705224,Bing Ran,1,2024,2024,US,Pennsylvania State University,Digital platforms and digital transformation,openalex,2013-2024
-A5042716179,Samir Khuller,1,2002,2002,US,"University of Maryland, College Park",Open government and open data,openalex,2000-2005
+A5042716179,Samir Khuller,2,2001,2002,US,"University of Maryland, College Park",Data Science and predictive analytics in government,openalex,2000-2005
 A5042776506,Luca Vicidomini,3,2017,2019,IT,University of Salerno,Open government and open data,openalex,2013-2024
 A5043116189,Kil Pyo Hong,1,2020,2020,KR,Baekseok University,"Strategy, governance and collaboration",openalex,2013-2024
 A5043124735,Ronald F. Meijer,3,2010,2019,NL,Ministry of Security and Justice,Open government and open data,openalex,2006-2012
@@ -478,7 +475,7 @@ A5045562342,Alberto Negro,1,2019,2019,IT,University of Salerno,Open government a
 A5045597201,Roger M. Downs,1,2002,2002,US,Pennsylvania State University,Data Science and predictive analytics in government,openalex,2000-2005
 A5045603211,Bartel Van de Walle,1,2018,2018,NL,Delft University of Technology,Emergency management,openalex,2013-2024
 A5045623537,Andreas Schaad,1,2009,2009,DE,SAP Research,Emergency management,openalex,2006-2012
-A5045876000,Lin Tzy Li,1,2011,2011,BR,Universidade Estadual de Campinas (Unicamp),Social media in government,openalex,2006-2012
+A5045876000,Lin Tzy Li,1,2011,2011,US,Virginia Tech,Social media in government,openalex,2006-2012
 A5045905886,Fredrick Mutungi,1,2019,2019,UG,Busitema University,Emergency management,openalex,2013-2024
 A5045911582,Oguz M. Aranay,1,2021,2021,IQ,University of Kirkuk,AI and algorithmic policy making,openalex,2013-2024
 A5045928055,Stephan D. Whitaker,1,2017,2017,US,Federal Reserve Bank of Cleveland,Open government and open data,openalex,2013-2024
@@ -527,7 +524,7 @@ A5049219173,Shu‐Ching Chen,2,2008,2008,US,Florida International University,Eme
 A5049242765,Bernadette Farias Lóscio,4,2016,2018,BR,Universidade Federal de Pernambuco,Open government and open data,openalex,2013-2024
 A5049252740,Cynthia K. Riemenschneider,1,2008,2008,US,University of Arkansas at Fayetteville,Digital platforms and digital transformation,openalex,2006-2012
 A5049418181,Cary Coglianese,1,2007,2007,US,University of Pennsylvania,e-Participation,openalex,2006-2012
-A5049449495,Lexing Xie,1,2011,2011,AU,Australian National University,Social media in government,openalex,2006-2012
+A5049449495,Lexing Xie,1,2011,2011,US,IBM Thomas J. Watson Research Center,Social media in government,openalex,2006-2012
 A5049542779,Tim Petersen,1,2002,2002,US,Tucson Police Department,Emergency management,openalex,2000-2005
 A5049560522,Gabriele Suffia,1,2023,2023,LU,University of Luxembourg,Smart cities,openalex,2013-2024
 A5049768806,Klemens Böhm,1,2009,2009,DE,Karlsruhe Institute of Technology,e-Participation,openalex,2006-2012
@@ -555,7 +552,7 @@ A5051492324,Pucktada Treeratpituk,1,2006,2006,US,Carnegie Mellon University,Data
 A5051668450,Thomas Schoegje,1,2024,2024,NL,Utrecht University,Data Science and predictive analytics in government,openalex,2013-2024
 A5051685513,Omar Ballester,1,2021,2021,CH,University of Lausanne,AI and algorithmic policy making,openalex,2013-2024
 A5051759098,Fredrik Carlsson,2,2023,2023,SE,University of Gothenburg,Digital platforms and digital transformation,openalex,2013-2024
-A5051828613,Muhammad Adeel Zaffar,1,2016,2016,PK,Lahore University of Management Sciences,"Strategy, governance and collaboration",openalex,2013-2024
+A5051828613,Muhammad Fareed Zaffar,1,2016,2016,PK,Lahore University of Management Sciences,"Strategy, governance and collaboration",openalex,2013-2024
 A5051844152,Norton Trevisan Roman,2,2008,2009,BR,FACCAMP,Data Science and predictive analytics in government,openalex,2006-2012
 A5051851888,Jeroen van den Hoven,1,2022,2022,NL,Delft University of Technology,AI and algorithmic policy making,openalex,2013-2024
 A5052113444,K. Sham Bhat,1,2007,2007,US,Pennsylvania State University,Data Science and predictive analytics in government,openalex,2006-2012
@@ -699,7 +696,6 @@ A5065268801,Hugo Silva,1,2024,2024,BR,Universidade Federal de Pernambuco,Digital
 A5065291136,Toine Pieters,1,2024,2024,NL,Utrecht University,Data Science and predictive analytics in government,openalex,2013-2024
 A5065432198,Antonia Sattlegger,2,2022,2024,NL,Delft University of Technology,AI and algorithmic policy making,openalex,2013-2024
 A5065555958,Ehsan Enami,1,2009,2009,IR,Tarbiat Modares University,Emergency management,openalex,2006-2012
-A5065604333,Joel R. Hernandez,1,2001,2001,US,MCNC,Open government and open data,openalex,2000-2005
 A5065694652,Nina Rizun,3,2023,2024,PL,Gdańsk University of Technology,Open government and open data,openalex,2013-2024
 A5065787879,David Dueñas-Cid,1,2024,2024,PL,Kozminski University,e-Participation,openalex,2013-2024
 A5065803398,F. Sun,2,2017,2018,US,Pennsylvania State University,Social media in government,openalex,2013-2024
@@ -717,7 +713,7 @@ A5066735994,Mayada Hansnata,1,2024,2024,AU,University of Technology Sydney,"Stra
 A5066740192,Carolina Tavares Lopes,1,2024,2024,BR,Pontifícia Universidade Católica do Rio Grande do Sul,Smart cities,openalex,2013-2024
 A5066850611,Xianyang Bai,1,2016,2016,CN,Hebei University,Open government and open data,openalex,2013-2024
 A5066898021,Giulia Maragno,2,2021,2021,IT,Politecnico di Milano,Blockchain and innovation,openalex,2013-2024
-A5066969389,Homa Atabakhsh A,2,2001,2002,US,University of Arizona,Emergency management,openalex,2000-2005
+A5066969389,Homa Atabakhsh,2,2001,2002,US,University of Arizona,Emergency management,openalex,2000-2005
 A5067022607,P.-O. Zander,2,2017,2018,DK,Aalborg University,Open government and open data,openalex,2013-2024
 A5067151994,Kirsten M. Winters,1,2015,2015,US,Oregon State University,Data Science and predictive analytics in government,openalex,2013-2024
 A5067188976,Yuanyuan Guo,3,2023,2024,CN,Tsinghua University,Social media in government,openalex,2013-2024
@@ -745,7 +741,7 @@ A5069438601,MARK N. GAHEGAN,2,2001,2002,US,Pennsylvania State University,Data Sc
 A5069492014,Rosiane Alves Palacios,1,2024,2024,BR,Pontifícia Universidade Católica do Rio Grande do Sul,Social media in government,openalex,2013-2024
 A5069538669,Ece Golukcetin,1,2018,2018,TR,Southern Aegean,Digital platforms and digital transformation,openalex,2013-2024
 A5069617930,Lida Huang,1,2018,2018,CN,Tsinghua University,Social media in government,openalex,2013-2024
-A5069626521,Cheng‐Fu Chou,1,2002,2002,US,"University of Maryland, College Park",Open government and open data,openalex,2000-2005
+A5069626521,Cheng-Fu Chou,2,2001,2002,US,"University of Maryland, College Park",Data Science and predictive analytics in government,openalex,2000-2005
 A5069866117,Fred Young Phillips,1,2002,2002,US,Oregon Health & Science University,Data Science and predictive analytics in government,openalex,2000-2005
 A5069949374,Naoual Ezzamouri,1,2018,2018,NL,Tilburg University,Open government and open data,openalex,2013-2024
 A5070119958,Livia Norström,1,2022,2022,SE,University of Gothenburg,Digital platforms and digital transformation,openalex,2013-2024
@@ -760,7 +756,6 @@ A5070843904,Tsegaye Tadesse,2,2002,2004,US,University of Nebraska–Lincoln,Data
 A5070859841,Gondy Leroy A,2,2008,2013,US,Claremont Graduate University,Data Science and predictive analytics in government,openalex,2006-2012
 A5070909466,Anthony Stefanidis,2,2002,2004,US,University of Maine,Data Science and predictive analytics in government,openalex,2000-2005
 A5070926324,Özlem Uzuner,2,2003,2015,US,MIT Computer Science and Artificial Intelligence Laboratory,Data Science and predictive analytics in government,openalex,2000-2005
-A5070962059,Sousan Karimi,1,2001,2001,US,MCNC,Open government and open data,openalex,2000-2005
 A5071015642,Peter T. Davis,2,2002,2003,US,Columbia University,Data Science and predictive analytics in government,openalex,2000-2005
 A5071092499,Ralf van Oosterhout,1,2018,2018,NL,Thauris,Open government and open data,openalex,2013-2024
 A5071103391,Benjamin L Schooley,2,2006,2007,US,Claremont Graduate University,Emergency management,openalex,2006-2012
@@ -771,7 +766,7 @@ A5071366959,Konstantinos A. Tarabanis,1,2021,2021,GR,Centre for Research and Tec
 A5071407605,Matthew Young,1,2021,2021,US,Syracuse University,AI and algorithmic policy making,openalex,2013-2024
 A5071435509,Ole Friedrich,1,2023,2023,DE,University of Münster,"Strategy, governance and collaboration",openalex,2013-2024
 A5071518229,Yannis K. Charalabidis,5,2020,2024,GR,University of the Aegean,"Strategy, governance and collaboration",openalex,2013-2024
-A5071551675,Junior Carlos Denner dos Santos,1,2018,2018,BR,University of Brasilia,Digital platforms and digital transformation,openalex,2013-2024
+A5071551675,Carlos Denner dos Santos Júnior,1,2018,2018,BR,University of Brasilia,Digital platforms and digital transformation,openalex,2013-2024
 A5071655991,José Mancera,1,2024,2024,CH,University of Fribourg,Social media in government,openalex,2013-2024
 A5071797583,Kathleen M. Bergen,1,2002,2002,US,University of Michigan,Data Science and predictive analytics in government,openalex,2000-2005
 A5071928559,Jordi Cucurull,1,2022,2022,ES,Scytl (Spain),"Strategy, governance and collaboration",openalex,2013-2024
@@ -790,7 +785,7 @@ A5072421066,Artur Potiguara Carvalho,1,2020,2020,BR,Universidade de Brasília,Op
 A5072558463,Abdelhamid Boudjelida,1,2016,2016,CA,Université Laval,e-Participation,openalex,2013-2024
 A5072637586,Marta Raus,1,2008,2008,CH,ETH Zurich,"Strategy, governance and collaboration",openalex,2006-2012
 A5072648195,Tero Päivärinta,1,2023,2023,SE,Luleå University of Technology,Digital platforms and digital transformation,openalex,2013-2024
-A5072750694,Songyouyi Zhang,1,2024,2024,CN,Beijing Normal University,Social media in government,openalex,2013-2024
+A5072750694,Shuai Zhang,1,2024,2024,CN,Beijing Normal University,Social media in government,openalex,2013-2024
 A5072840153,C Velikanov,3,2010,2018,RU,MEMORIAL Society,e-Participation,openalex,2006-2012
 A5072869372,Yelena Yesha,2,2001,2003,US,"University of Maryland, Baltimore County","Strategy, governance and collaboration",openalex,2000-2005
 A5072879151,Zamira Dzhusupova,2,2012,2013,MO,UNU-IIST,Digital platforms and digital transformation,openalex,2006-2012
@@ -881,12 +876,13 @@ A5081234961,Iryna Susha,1,2019,2019,SE,Örebro University,"Strategy, governance 
 A5081464279,Antonio Marciano,1,2018,2018,IT,Regione Campania,Open government and open data,openalex,2013-2024
 A5081582862,Leana Golubchik,3,2001,2005,US,University of Southern California,Data Science and predictive analytics in government,openalex,2000-2005
 A5081648898,Alfred Tat‐Kei Ho,1,2024,2024,HK,City University of Hong Kong,Open government and open data,openalex,2013-2024
+A5081674613,Muhammad Adeel Zaffar,1,2016,2016,PK,Lahore University of Management Sciences,"Strategy, governance and collaboration",openalex,2013-2024
 A5081746307,Gianluca C. Misuraca,2,2006,2021,CH,"College of Management of Technology, Odyssea",Digital platforms and digital transformation,openalex,2006-2012
 A5081806308,Niels de Winne,2,2011,2011,NL,Delft University of Technology,Open government and open data,openalex,2006-2012
 A5081811548,Lik‐Hang Lee,1,2022,2022,KR,Korea Advanced Institute of Science and Technology,Social media in government,openalex,2013-2024
 A5081869570,Nina Khairova,1,2024,2024,UA,"National Technical University ""Kharkiv Polytechnic Institute""",Social media in government,openalex,2013-2024
 A5081923288,Ken Ross,1,2002,2002,US,Columbia University,Data Science and predictive analytics in government,openalex,2000-2005
-A5081945369,de Oliveira Leonardo Ferreira,1,2018,2018,BR,University of Brasilia,Digital platforms and digital transformation,openalex,2013-2024
+A5081945369,Leonardo Ferreira de Oliveira,1,2018,2018,BR,University of Brasilia,Digital platforms and digital transformation,openalex,2013-2024
 A5081979968,Sebastian Neumaier,1,2016,2016,AT,Vienna University of Economics and Business,Open government and open data,openalex,2013-2024
 A5082018397,Maria Angela Pellegrino,1,2019,2019,IT,University of Salerno,Open government and open data,openalex,2013-2024
 A5082187722,Renato De Donato,2,2017,2018,IT,University of Salerno,Open government and open data,openalex,2013-2024
@@ -937,7 +933,7 @@ A5085946903,Isaac Kwame Oduro,1,2017,2017,US,Case Western Reserve University,Ope
 A5086062017,Dennis Taratus,1,2008,2008,US,Empire State Development,Emergency management,openalex,2006-2012
 A5086106861,J. Ignacio Criado,10,2017,2024,ES,Universidad Autónoma de Madrid,Social media in government,openalex,2013-2024
 A5086233978,Ralf-Martin Soe,1,2023,2023,EE,Tallinn University of Technology,Smart cities,openalex,2013-2024
-A5086302230,M  Tsugawa,2,2004,2007,US,University of Florida,Data Science and predictive analytics in government,openalex,2000-2005
+A5086302230,M. Tsugawa,2,2004,2007,US,University of Florida,Data Science and predictive analytics in government,openalex,2000-2005
 A5086430213,James P. Zappen,4,2002,2009,US,Rensselaer Polytechnic Institute,e-Participation,openalex,2000-2005
 A5086523033,Anastasija Nikiforova,4,2024,2024,EE,University of Tartu,Open government and open data,openalex,2013-2024
 A5086630704,Mark Harrower,1,2002,2002,US,Pennsylvania State University,Data Science and predictive analytics in government,openalex,2000-2005
@@ -951,7 +947,7 @@ A5087241000,Y. M. Chen,1,2024,2024,TW,National Taiwan University,AI and algorith
 A5087258577,Youngmin Cho,1,2020,2020,KR,Seoul National University,"Strategy, governance and collaboration",openalex,2013-2024
 A5087349195,Christos Ziozias,1,2022,2022,GR,University of Thessaly,Smart cities,openalex,2013-2024
 A5087427063,Borislava I. Simidchieva,1,2008,2008,US,University of Massachusetts Amherst,e-Participation,openalex,2006-2012
-A5087437068,Hanan Samet,6,2000,2005,US,"University of Maryland, College Park",Data Science and predictive analytics in government,openalex,2000-2005
+A5087437068,Hanan Samet,7,2000,2005,US,"University of Maryland, College Park",Data Science and predictive analytics in government,openalex,2000-2005
 A5087539194,Beomgeun Cho,1,2020,2020,US,"University at Albany, State University of New York","Strategy, governance and collaboration",openalex,2013-2024
 A5087581719,Steven D. Sheetz,3,2011,2016,US,Virginia Tech,Social media in government,openalex,2006-2012
 A5087762400,Fotios Fitsilis,1,2023,2023,GR,Hellenic Parliament,AI and algorithmic policy making,openalex,2013-2024
@@ -996,7 +992,7 @@ A5090261121,Hector Jasso,2,2007,2008,US,San Diego Supercomputer Center,Emergency
 A5090361090,Lynda Hardman,1,2024,2024,NL,Centrum Wiskunde & Informatica,Data Science and predictive analytics in government,openalex,2013-2024
 A5090409656,Nilay Yavuz,3,2015,2019,TR,Middle East Technical University,Digital platforms and digital transformation,openalex,2013-2024
 A5090437599,Adegboyega Ojo,15,2009,2020,IE,Ollscoil na Gaillimhe – University of Galway,Open government and open data,openalex,2006-2012
-A5090531506,D. Kim,2,2017,2024,KR,Seoul National University,AI and algorithmic policy making,openalex,2013-2024
+A5090531506,Dae-Eun Kim,1,2024,2024,KR,Seoul National University,AI and algorithmic policy making,openalex,2013-2024
 A5090592713,Francisco J. Artigas,2,2001,2009,US,Meadowlands Environmental Research Institute,Emergency management,openalex,2000-2005
 A5090608966,Gı́sli R. Hjaltason,1,2001,2001,US,"University of Maryland, College Park",Data Science and predictive analytics in government,openalex,2000-2005
 A5090623874,Manuel A. Pérez-Quiñones,2,2008,2013,US,Virginia Tech,Social media in government,openalex,2006-2012
@@ -1009,7 +1005,7 @@ A5091128805,Hal Martin,1,2017,2017,US,Federal Reserve Bank of Cleveland,Open gov
 A5091255196,Dustin Hillard,1,2006,2006,US,University of Washington,Data Science and predictive analytics in government,openalex,2006-2012
 A5091734971,Tobias Siebenlist,3,2018,2019,DE,Offene Kommunen.NRW Institut e.V.,Open government and open data,openalex,2013-2024
 A5091813158,Stuart W. Shulman,3,2001,2006,US,Drake University,Data Science and predictive analytics in government,openalex,2000-2005
-A5091827975,Ursula Gorham,2,2012,2013,US,"University of Maryland, College Park",Digital platforms and digital transformation,openalex,2006-2012
+A5091827975,Ursula Gorham,1,2012,2012,US,"University of Maryland, College Park",Digital platforms and digital transformation,openalex,2006-2012
 A5091850074,David W. Scott,3,2001,2003,US,Rice University,Data Science and predictive analytics in government,openalex,2000-2005
 A5091860105,Tilman Wagner,1,2017,2017,DE,Deutsche Welle,Open government and open data,openalex,2013-2024
 A5092438323,Mäjt Wik,1,2023,2023,SE,University of Gothenburg,Digital platforms and digital transformation,openalex,2013-2024
@@ -1045,6 +1041,7 @@ A5100331246,Nan Zhang,2,2016,2019,CN,Tsinghua University,Digital platforms and d
 A5100332568,Zhen Li,1,2016,2016,US,Albion College,Smart cities,openalex,2013-2024
 A5100337209,Min Chen,1,2008,2008,US,University of Montana,Emergency management,openalex,2006-2012
 A5100345333,Jing Zhang,7,2011,2023,US,Clark University,Open government and open data,openalex,2006-2012
+A5100359345,Dongwook Kim,1,2017,2017,KR,Seoul National University,Open government and open data,openalex,2013-2024
 A5100376259,Jungwoo Lee,1,2019,2019,KR,Yonsei University,Digital platforms and digital transformation,openalex,2013-2024
 A5100389797,Na Liu,1,2014,2014,SG,Singapore Management University,Smart cities,openalex,2013-2024
 A5100392089,Wei Wang,2,2003,2004,US,University of North Carolina at Chapel Hill,Open government and open data,openalex,2000-2005
@@ -1056,7 +1053,7 @@ A5100649170,Wang Jin,1,2015,2015,US,Massachusetts Institute of Technology,Open g
 A5100656150,Sang‐Wook Kim,1,2019,2019,KR,Hanyang University,Emergency management,openalex,2013-2024
 A5100666554,Yang Xiang,1,2002,2002,US,University of Arizona,Emergency management,openalex,2000-2005
 A5100667755,Shaohui Wang,1,2016,2016,CN,Wuhan University,Digital platforms and digital transformation,openalex,2013-2024
-A5100672024,He Zhang,2,2018,2022,CN,Tsinghua University,Social media in government,openalex,2013-2024
+A5100672024,Hui Zhang,1,2018,2018,CN,Tsinghua University,Social media in government,openalex,2013-2024
 A5100693875,Dapeng Liu,1,2018,2018,US,Virginia Commonwealth University,"Strategy, governance and collaboration",openalex,2013-2024
 A5100695128,Yi Liu,1,2018,2018,CN,China People's Public Security University,Social media in government,openalex,2013-2024
 A5100776555,Jun Gao,1,2006,2006,US,University of Nebraska–Lincoln,e-Participation,openalex,2006-2012
@@ -1125,11 +1122,11 @@ A5103239339,A. F. van Veenstra,2,2018,2023,NL,Netherlands Organisation for Appli
 A5103245560,Georgios Papageorgiou,1,2024,2024,GR,University of the Aegean,Open government and open data,openalex,2013-2024
 A5103257722,Antonio Molin,1,2024,2024,SE,University of Gothenburg,AI and algorithmic policy making,openalex,2013-2024
 A5103328223,Myria Watkins Allen,1,2008,2008,US,University of Arkansas at Fayetteville,Digital platforms and digital transformation,openalex,2006-2012
-A5103329729,Paul T. Jaeger,6,2010,2013,US,"University of Maryland, College Park",Social media in government,openalex,2006-2012
+A5103329729,Paul T. Jaeger,5,2010,2012,US,"University of Maryland, College Park",Social media in government,openalex,2006-2012
 A5103338073,Dean F. Duncan,3,2003,2008,US,University of North Carolina at Chapel Hill,Open government and open data,openalex,2000-2005
 A5103340374,Qingfeng He,1,2004,2004,US,North Carolina State University,Data Science and predictive analytics in government,openalex,2000-2005
 A5103347299,Ashraf Memon,1,2002,2002,US,University of California San Diego,Open government and open data,openalex,2000-2005
-A5103352687,Annie I. Antón,1,2004,2004,US,University of Massachusetts,Data Science and predictive analytics in government,openalex,2000-2005
+A5103352687,Annie I. Antón,1,2004,2004,US,North Carolina State University,Data Science and predictive analytics in government,openalex,2000-2005
 A5103512739,Jiayi Pan,1,2008,2008,US,Stanford University,Data Science and predictive analytics in government,openalex,2006-2012
 A5103890743,Gianluca Santangelo,3,2017,2019,IT,University of Salerno,Open government and open data,openalex,2013-2024
 A5104023333,Marco Vink,1,2019,2019,NL,Research and Documentation Centre,Open government and open data,openalex,2013-2024
@@ -1149,14 +1146,14 @@ A5109072285,Nuša Erman,1,2009,2009,SI,University of Ljubljana,"Strategy, govern
 A5109165585,Carla S. Thomas,1,2007,2007,US,"University of California, Davis",Emergency management,openalex,2006-2012
 A5109309339,Shuhua Liu,1,2007,2007,US,University of Washington,Digital platforms and digital transformation,openalex,2006-2012
 A5109355176,Millicent Eidson,1,2004,2004,US,"University at Albany, State University of New York",Emergency management,openalex,2000-2005
-A5109366387,Wei‐Han Cheng,1,2002,2002,US,TeleGIF,Open government and open data,openalex,2000-2005
+A5109366387,W. C. Cheng,2,2001,2002,US,TeleGIF,Data Science and predictive analytics in government,openalex,2000-2005
 A5109523781,Khaled Gaaloul,1,2009,2009,DE,SAP Research,Emergency management,openalex,2006-2012
 A5109861718,Jaime Carbonell,1,2004,2004,US,Carnegie Mellon University,Data Science and predictive analytics in government,openalex,2000-2005
 A5109885346,Giovanni Maria Sacco,1,2007,2007,IT,University of Turin,Data Science and predictive analytics in government,openalex,2006-2012
 A5109924510,Hsinchun Chen,5,2001,2004,US,University of Arizona,Emergency management,openalex,2000-2005
 A5110308216,Alberto Polzonetti,1,2010,2010,IT,Università di Camerino,"Strategy, governance and collaboration",openalex,2006-2012
 A5110433428,Steve Goddard,2,2002,2004,US,University of Nebraska-Lincoln,Data Science and predictive analytics in government,openalex,2000-2005
-A5110589602,Shengqiang Fu,1,2002,2002,US,University of Arizona,Emergency management,openalex,2000-2005
+A5110589602,Sibao Fu,1,2002,2002,US,University of Arizona,Emergency management,openalex,2000-2005
 A5110603115,Don Reich,2,2007,2008,US,Public Safety Network,Emergency management,openalex,2006-2012
 A5110704686,Andrea Petta,1,2017,2017,IT,University of Salerno,Open government and open data,openalex,2013-2024
 A5110980345,M.C. Dobson,1,2002,2002,US,University of Michigan,Data Science and predictive analytics in government,openalex,2000-2005
@@ -1180,12 +1177,13 @@ A5113502250,Pierre Rossel,1,2005,2005,CH,École Polytechnique Fédérale de Laus
 A5113507560,Allen R. Hanson,1,2002,2002,US,University of Massachusetts Amherst,Data Science and predictive analytics in government,openalex,2000-2005
 A5113692772,Maria Christina Binz-Scharf,1,2004,2004,US,Harvard University,"Strategy, governance and collaboration",openalex,2000-2005
 A5113814074,Vagelis Hristidis,1,2008,2008,US,Florida International University,Emergency management,openalex,2006-2012
-A5113929748,Kyongwon Choi,1,2017,2017,AU,University of Wollongong,Social media in government,openalex,2013-2024
+A5113929748,K. P. Choi,1,2017,2017,AU,University of Wollongong,Social media in government,openalex,2013-2024
 A5113972260,Aabhas V. Paliwal,1,2003,2003,US,Rutgers University,"Strategy, governance and collaboration",openalex,2000-2005
 A5114019730,Thomas A. Horan,2,2006,2007,US,Claremont Graduate University,Emergency management,openalex,2006-2012
 A5114168352,David F. Andersen,1,2007,2007,US,"University at Albany, State University of New York","Strategy, governance and collaboration",openalex,2006-2012
 A5114169613,Tao Lin,1,2005,2005,US,"Systems, Applications & Products in Data Processing (United States)",Emergency management,openalex,2000-2005
 A5114579743,Thomas Wellings,2,2023,2024,CH,University of Fribourg,Social media in government,openalex,2013-2024
+A5119269592,He Zhang,1,2022,2022,CN,Tsinghua University,Social media in government,openalex,2013-2024
 A5129186716,Claudio Gutiérrez,1,2011,2011,CL,University of Chile,Open government and open data,openalex,2006-2012
 A5129214611,Miguel A. Martínez-Prieto,1,2011,2011,ES,Universidad de Valladolid,Open government and open data,openalex,2006-2012
 name:abdellatif_a,Ahmed Abdellatif,1,2013,2013,TN,Tunis University,"Strategy, governance and collaboration",name_only,2013-2024
@@ -1194,7 +1192,7 @@ name:afonso_r,Ricardo Alexandre Afonso,1,2015,2015,BR,Universidade Federal de Al
 name:agosto_d,Denise E. Agosto,1,2016,2016,US,Drexel University,Social media in government,name_only,2013-2024
 name:ahn_m,M. Ahn,3,2017,2021,US,University of Massachusetts Boston,AI and algorithmic policy making,name_only,2013-2024
 name:ai_x,Xiaoyan Ai,1,2017,2017,CN,Huazhong University of Science and Technology,Open government and open data,name_only,2013-2024
-name:aleksei_m,M. Aleksei,1,2016,2016,RU,Lobachevsky State University of Nizhny Novgorod,Social media in government,name_only,2013-2024
+name:aleksei_m,Aleksei Martynov,1,2016,2016,RU,Lobachevsky State University of Nizhny Novgorod,Social media in government,name_only,2013-2024
 name:alexandrova_a,Assia Alexandrova,1,2015,2015,GB,The Open University,"Strategy, governance and collaboration",name_only,2013-2024
 name:alvaro_a,Alexandre Álvaro,1,2015,2015,BR,Universidade Federal de Pernambuco,Smart cities,name_only,2013-2024
 name:an_y,Y. J. An,1,2016,2016,US,Essex County College,Data Science and predictive analytics in government,name_only,2013-2024
@@ -1222,9 +1220,9 @@ name:bostian_c,C. W. Bostian,1,2001,2001,US,Virginia Tech,Emergency management,n
 name:bouchard_g,Guillaume Bouchard,1,2011,2011,FR,Xerox Research Center Europe Data Mining and Machine Learning Grenoble,Social media in government,name_only,2006-2012
 name:bouslama_f,Faouzi Bouslama,1,2008,2008,CA,Universite Laval,"Strategy, governance and collaboration",name_only,2006-2012
 name:brandao_b,Bruno Cedraz Brandao,1,2008,2008,BR,Universidade Estadual de Campinas (Unicamp),Data Science and predictive analytics in government,name_only,2006-2012
-name:brens_l,L  De Brens,1,2004,2004,BZ,University of Belize,Data Science and predictive analytics in government,name_only,2000-2005
+name:brens_l,L. de Brens,1,2004,2004,DO,Pontificia Universidad Católica Madre y Maestra,Data Science and predictive analytics in government,openalex,2000-2005
 name:bridges_f,Frank Bridges,1,2011,2011,US,Rutgers University,Social media in government,name_only,2006-2012
-name:brooks_o,O  Brooks,1,2004,2004,US,Organization of American States,Data Science and predictive analytics in government,name_only,2000-2005
+name:brooks_o,O. Brooks,1,2004,2004,BZ,"National Drug Abuse Control Council, Belize",Data Science and predictive analytics in government,openalex,2000-2005
 name:busker_t,Tony Busker,1,2011,2011,NL,Rotterdam University,Digital platforms and digital transformation,name_only,2006-2012
 name:butler_b,Brian S. Butler,1,2014,2014,US,University of Maryland,Open government and open data,name_only,2013-2024
 name:cantarino_r,Raphaella Cantarino,1,2024,2024,BR,Ministry of Education,Digital platforms and digital transformation,name_only,2013-2024
@@ -1242,7 +1240,7 @@ name:chen_k,Kuang-hua Chen,1,2020,2020,TW,National Taiwan University,AI and algo
 name:chen_l,Leon Chen,1,2005,2005,US,University of Utah,Digital platforms and digital transformation,name_only,2000-2005
 name:chen_s,Shanshan Chen,1,2017,2017,CN,Jinan University,"Strategy, governance and collaboration",name_only,2013-2024
 name:chen_t,Tao Chen,1,2019,2019,CN,Huazhong University of Science and Technology,AI and algorithmic policy making,name_only,2013-2024
-name:chen_w,W.  Chen,1,2004,2004,US,University of Massachusetts,Data Science and predictive analytics in government,name_only,2000-2005
+name:chen_w,W. Chen,1,2004,2004,US,University of Massachusetts,Data Science and predictive analytics in government,openalex,2000-2005
 name:chen_y,Y.-C. Chen,1,2020,2020,US,University of Nebraska System,AI and algorithmic policy making,name_only,2013-2024
 name:cheng_s,Su-Chuan Cheng,1,2024,2024,TW,Taichung City Government,e-Participation,name_only,2013-2024
 name:cho_h,Hyun Suk Cho,1,2016,2016,KR,Seoul National University of Science and Technology,Open government and open data,name_only,2013-2024
@@ -1254,8 +1252,8 @@ name:chourabi_h,H. Chourabi,2,2008,2011,CA,Universite Laval,"Strategy, governanc
 name:christiansen_l,Lærke Vinther Christiansen,1,2023,2023,NL,Delft University of Technology,"Strategy, governance and collaboration",name_only,2013-2024
 name:chu_s,S. Chu,1,2021,2021,US,University of Massachusetts Boston,Open government and open data,name_only,2013-2024
 name:cobo_m,Manuel J. Cobo,1,2016,2016,ES,University of Cadiz,"Strategy, governance and collaboration",name_only,2013-2024
-name:cole_r,R  Cole,1,2004,2004,US,University of Colorado,Data Science and predictive analytics in government,name_only,2000-2005
-name:connolly_r,R  Connolly,1,2004,2004,DO,Pontificia Universidad Católica Madre y Maestra,Data Science and predictive analytics in government,name_only,2000-2005
+name:cole_r,R. Cole,1,2004,2004,US,University of Colorado,Data Science and predictive analytics in government,openalex,2000-2005
+name:connolly_r,R. Connolly,1,2004,2004,US,Organization of American States,Data Science and predictive analytics in government,openalex,2000-2005
 name:conrad_f,F. G. Conrad,1,2001,2001,US,US Bureau of Labor Statistics,e-Participation,name_only,2000-2005
 name:constantino_e,Everton Rufino Constantino,1,2008,2008,BR,Universidade Estadual de Campinas (Unicamp),Data Science and predictive analytics in government,name_only,2006-2012
 name:coria_s,Sergio R. Coria,1,2013,2013,MX,Universidad de la Sierra Sur,Smart cities,name_only,2013-2024
@@ -1311,7 +1309,7 @@ name:hardisty_f,Frank Hardisty,1,2001,2001,US,Pennsylvania State University,Data
 name:hardy_m,Matthew Hardy,1,2011,2011,CA,Fisheries and Oceans Canada,Data Science and predictive analytics in government,name_only,2006-2012
 name:hauck_r,Roslin V. Hauck,1,2001,2001,US,University of Arizona,Emergency management,name_only,2000-2005
 name:heenan_c,Charles Heenan,1,2002,2002,US,Stanford University,Data Science and predictive analytics in government,name_only,2000-2005
-name:herrera_m,M. Herrera,1,2004,2004,DO,"National Drug Council, Dominican Republic",Data Science and predictive analytics in government,name_only,2000-2005
+name:herrera_m,M. Herrera,1,2004,2004,DO,"National Drug Council, Dominican Republic",Data Science and predictive analytics in government,openalex,2000-2005
 name:holden_s,S. H. Holden,1,2013,2013,US,Octo Consulting Group,Digital platforms and digital transformation,name_only,2013-2024
 name:horrocks_i,Ivan Horrocks,1,2015,2015,GB,The Open University,"Strategy, governance and collaboration",name_only,2013-2024
 name:hou_c,Chengcheng Hou,1,2024,2024,CN,Fudan University,Digital platforms and digital transformation,name_only,2013-2024
@@ -1325,6 +1323,7 @@ name:hwang_h,Hanchan Hwang,1,2016,2016,KR,Seoul National University,Social media
 name:idemitsu_k,K. Idemitsu,1,2021,2021,JP,"Ministry of Economy, Trade and Industry (Japan)",Digital platforms and digital transformation,name_only,2013-2024
 name:iyengar_s,Shanto Iyengar,1,2001,2001,US,Stanford University,e-Participation,name_only,2000-2005
 name:jackson_s,S Jackson,1,2006,2006,US,University of Michigan,e-Participation,name_only,2006-2012
+name:jaja_joseph,Joseph JaJa,1,2007,2007,US,"University of Maryland, College Park",Open government and open data,openalex,2006-2012
 name:jarman_h,H Jarman,1,2014,2014,US,University of Michigan,Open government and open data,name_only,2013-2024
 name:jensen_t,Tina Blegind Jensen,1,2016,2016,DK,Copenhagen Business School,"Strategy, governance and collaboration",name_only,2013-2024
 name:jeong_s,Seo Hwa Jeong,1,2016,2016,KR,Seoul National University of Science and Technology,Open government and open data,name_only,2013-2024
@@ -1334,7 +1333,7 @@ name:jr_p,"Peter H. Kahn, Jr.",1,2008,2008,US,University of Washington,Digital p
 name:jr_w,"William J. McIver, Jr.",1,2001,2001,US,Brown University,Digital platforms and digital transformation,name_only,2000-2005
 name:jung_k,K. Jung,1,2020,2020,KR,Seoul National University,"Strategy, governance and collaboration",name_only,2013-2024
 name:kang_s,S. Kang,1,2017,2017,KR,Seoul National University of Science and Technology,"Strategy, governance and collaboration",name_only,2013-2024
-name:kasad_t,T R Kasad,1,2004,2004,US,University of Florida,Data Science and predictive analytics in government,name_only,2000-2005
+name:kasad_t,T. R. Kasad,1,2004,2004,US,University of Florida,Data Science and predictive analytics in government,openalex,2000-2005
 name:keeley_e,Edward S. Keeley,1,2009,2009,US,"Washington State (government, Olympia)",Data Science and predictive analytics in government,name_only,2006-2012
 name:keller_t,Thomas E. Keller,2,2018,2019,US,University of South Florida,Open government and open data,name_only,2013-2024
 name:keromytis_a,Angelos D. Keromytis,1,2013,2013,US,Columbia University,Open government and open data,name_only,2013-2024
@@ -1362,7 +1361,6 @@ name:lara_r,Rodrigo D. Lara,1,2021,2021,BR,Secretaria de Estado de Planejamento 
 name:larson_t,Teresa Larson,1,2002,2002,US,Drake University,Digital platforms and digital transformation,name_only,2000-2005
 name:lee_g,G. Lee,1,2011,2011,US,American University,Open government and open data,name_only,2006-2012
 name:lee_j,J. Lee,1,2007,2007,US,Oklahoma State University,Emergency management,name_only,2006-2012
-name:lee_jaeyong,Jaeyong Lee,1,2001,2001,US,National Institute of Statistical Sciences,Open government and open data,name_only,2000-2005
 name:lee_s,S. Lee,1,2020,2020,KR,Yonsei University,"Strategy, governance and collaboration",name_only,2013-2024
 name:lee_suekyeong,Sue-kyeong Lee,1,2024,2024,KR,Seoul National University,AI and algorithmic policy making,name_only,2013-2024
 name:leertouwer_e,Erik Leertouwer,1,2011,2011,NL,Ministry of Security and Justice,Digital platforms and digital transformation,name_only,2006-2012
@@ -1392,7 +1390,7 @@ name:meijer_k,Koen Meijer,1,2020,2020,NL,Delft University of Technology,Digital 
 name:mesko_m,M. Meško,1,2020,2020,SI,University of Maribor,Smart cities,name_only,2013-2024
 name:meza_m,Mónica Pérez-Meza,1,2013,2013,MX,Universidad de la Sierra Sur,Smart cities,name_only,2013-2024
 name:midkiff_s,S. F. Midkiff,1,2001,2001,US,Virginia Tech,Emergency management,name_only,2000-2005
-name:mikhail_b,B. Mikhail,1,2016,2016,RU,Lobachevsky State University of Nizhny Novgorod,Social media in government,name_only,2013-2024
+name:mikhail_b,Mikhail Bundin,1,2016,2016,RU,Lobachevsky State University of Nizhny Novgorod,Social media in government,name_only,2013-2024
 name:millard_j,J. Millard,1,2020,2020,DK,Danish Technological Institute,Open government and open data,name_only,2013-2024
 name:mishra_a,Alka Mishra,1,2018,2018,IN,National Informatics Centre,Digital platforms and digital transformation,name_only,2013-2024
 name:misra_d,Durga Prasad Misra,1,2018,2018,IN,National Informatics Centre,Digital platforms and digital transformation,name_only,2013-2024
@@ -1416,20 +1414,20 @@ name:novak_a,Anna-Sophie Novak,1,2021,2021,AT,Danube University Krems,Digital pl
 name:nunes_e,Eunice P. dos Santos Nunes,1,2017,2017,BR,Universidade Federal de Mato Grosso,Open government and open data,name_only,2013-2024
 name:oliveira_h,Hélio Rodrigues de Oliveira,1,2016,2016,BR,Universidade Federal de Pernambuco,Open government and open data,name_only,2013-2024
 name:oliveira_m,M. I. S. Oliveira,1,2018,2018,BR,Universidade Federal de Pernambuco,Open government and open data,name_only,2013-2024
-name:ortega_c,C  Ortega,1,2004,2004,US,Organization of American States,Data Science and predictive analytics in government,name_only,2000-2005
+name:ortega_c,C. Ortega,1,2004,2004,US,Organization of American States,Data Science and predictive analytics in government,openalex,2000-2005
 name:paletti_a,A. Paletti,1,2017,2017,GB,London School of Economics and Political Science,Digital platforms and digital transformation,name_only,2013-2024
 name:parcell_j,J. Parcell,1,2013,2013,US,Virginia Tech,Digital platforms and digital transformation,name_only,2013-2024
 name:park_h,Hyesung Park,1,2022,2022,KR,Korea University,Smart cities,name_only,2013-2024
 name:park_j,Joonsuk Park,1,2012,2012,US,Cornell University,e-Participation,name_only,2006-2012
 name:parkhurst_n,Nicholet Deschine Parkhurst,1,2015,2015,US,Arizona State University,Digital platforms and digital transformation,name_only,2013-2024
 name:parlak_i,İsmet Parlak,1,2015,2015,TR,Pamukkale University,Social media in government,name_only,2013-2024
-name:patil_m,M  Patil,1,2004,2004,US,Carnegie Mellon University,Data Science and predictive analytics in government,name_only,2000-2005
+name:patil_m,M. Patil,1,2004,2004,US,University of Florida,Data Science and predictive analytics in government,openalex,2000-2005
 name:paula_n,Natalia Paula,1,2019,2019,BR,Universidade de Pernambuco,Social media in government,name_only,2013-2024
 name:peake_j,Jeffrey S. Peake,1,2004,2004,US,University of Nebraska at Omaha,Data Science and predictive analytics in government,name_only,2000-2005
 name:pena_a,A. Cerdeira-Pena,1,2011,2011,ES,Universidade da Coruña,"Strategy, governance and collaboration",name_only,2006-2012
 name:petrik_k,K Petrik,1,2009,2009,AU,University of Queensland,e-Participation,name_only,2006-2012
 name:pilling_d,D. Pilling,1,2007,2007,GB,"City, University of London","Strategy, governance and collaboration",name_only,2006-2012
-name:pineres_b,B  Piñeres,1,2004,2004,US,Organization of American States,Data Science and predictive analytics in government,name_only,2000-2005
+name:pineres_b,B. Piñeres,1,2004,2004,US,Organization of American States,Data Science and predictive analytics in government,openalex,2000-2005
 name:pinto_h,Higor dos Santos Pinto,1,2018,2018,BR,Fluminense Federal University,Open government and open data,name_only,2013-2024
 name:places_a,Á. S. Places,1,2011,2011,ES,Universidade da Coruña,"Strategy, governance and collaboration",name_only,2006-2012
 name:pozzebon_m,Marlei Pozzebon,1,2017,2017,CA,HEC Montréal,Digital platforms and digital transformation,name_only,2013-2024
@@ -1462,7 +1460,7 @@ name:scholl_h,H. J Scholl,4,2004,2024,US,University of Washington,Digital platfo
 name:schwendener_a,Anna Picco-Schwendener,1,2019,2019,CH,Università della Svizzera italiana,Digital platforms and digital transformation,name_only,2013-2024
 name:scrollini_f,F. Scrollini,1,2017,2017,UY,Iniciativa Latinoamericana por los Datos Abiertos (ILDA),Emergency management,name_only,2013-2024
 name:semaan_b,Bryan C. Semaan,1,2014,2014,US,University of Hawaii,Social media in government,name_only,2013-2024
-name:sforza_v,V  Cavalli-Sforza,1,2004,2004,US,Carnegie Mellon University,Data Science and predictive analytics in government,name_only,2000-2005
+name:sforza_v,V. Cavalli-Sforza,1,2004,2004,US,Carnegie Mellon University,Data Science and predictive analytics in government,openalex,2000-2005
 name:shahabi_c,Cyrus Shahabi,1,2001,2001,US,University of Southern California,Data Science and predictive analytics in government,name_only,2000-2005
 name:shahzad_h,Hamza Shahzad,1,2020,2020,PK,Lahore University of Management Sciences,Social media in government,name_only,2013-2024
 name:shapira_k,Krassimira Paskaleva-Shapira,1,2006,2006,DE,Karlsruhe Research Center,"Strategy, governance and collaboration",name_only,2006-2012
@@ -1485,10 +1483,10 @@ name:takamatsu_s,Sara Takamatsu,1,2023,2023,BE,KU Leuven,"Strategy, governance a
 name:takatsuka_m,Masa Takatsuka,1,2001,2001,US,Pennsylvania State University,Data Science and predictive analytics in government,name_only,2000-2005
 name:tan_h,Haibo Tan,1,2016,2016,CN,Tsinghua University,Digital platforms and digital transformation,name_only,2013-2024
 name:tang_m,Muhchyun Tang,1,2020,2020,TW,National Taiwan University,AI and algorithmic policy making,name_only,2013-2024
-name:taveras_p,P  Taveras,1,2004,2004,DO,Pontificia Universidad Católica Madre y Maestra,Data Science and predictive analytics in government,name_only,2000-2005
+name:taveras_p,P. Taveras,1,2004,2004,DO,Pontificia Universidad Católica Madre y Maestra,Data Science and predictive analytics in government,openalex,2000-2005
 name:teerling_m,M. L. Teerling,1,2009,2009,NL,Novay,Digital platforms and digital transformation,name_only,2006-2012
 name:thaens_m,M. Thaens,1,2008,2008,NL,Erasmus University Rotterdam,Digital platforms and digital transformation,name_only,2006-2012
-name:towsley_d,D  Towsley,1,2004,2004,US,University of Colorado,Data Science and predictive analytics in government,name_only,2000-2005
+name:towsley_d,D. Towsley,1,2004,2004,US,University of Massachusetts,Data Science and predictive analytics in government,openalex,2000-2005
 name:tran_j,Joshua Tran,1,2002,2002,US,University of California San Diego,Open government and open data,name_only,2000-2005
 name:travis_d,Diane Travis,1,2014,2014,US,University of Maryland,Open government and open data,name_only,2013-2024
 name:trejo_j,Juan Luna-Trejo,1,2013,2013,MX,Universidad de la Sierra Sur,Smart cities,name_only,2013-2024
@@ -1496,9 +1494,9 @@ name:vasilakis_n,Nikos Vasilakis,1,2023,2023,GR,National Infrastructures for Res
 name:vasquez_s,Sandra K. Ramírez-Vásquez,1,2013,2013,MX,Universidad de la Sierra Sur,Smart cities,name_only,2013-2024
 name:vatrapu_r,Ravi K. Vatrapu,1,2009,2009,DK,Copenhagen Business School,Social media in government,name_only,2006-2012
 name:veiga_l,L. Veiga,1,2017,2017,PT,United Nations University (UNU-EGOV),"Strategy, governance and collaboration",name_only,2013-2024
-name:velez_b,B. Velez,1,2006,2006,PR,"University of Puerto Rico, Mayagüez",Data Science and predictive analytics in government,name_only,2006-2012
-name:velez_i,I. P. Velez,1,2006,2006,PR,"University of Puerto Rico, Mayagüez",Data Science and predictive analytics in government,name_only,2006-2012
-name:ventura_j,J  Ventura,1,2004,2004,DO,Pontificia Universidad Católica Madre y Maestra,Data Science and predictive analytics in government,name_only,2000-2005
+name:velez_b,Bienvenido Vélez-Rivera,1,2006,2006,PR,"University of Puerto Rico, Mayagüez",Data Science and predictive analytics in government,name_only,2006-2012
+name:velez_i,Iván P. Vélez-Ramírez,1,2006,2006,PR,"University of Puerto Rico, Mayagüez",Data Science and predictive analytics in government,name_only,2006-2012
+name:ventura_j,J. Ventura,1,2004,2004,DO,Pontificia Universidad Católica Madre y Maestra,Data Science and predictive analytics in government,openalex,2000-2005
 name:viedma_e,Enrique Herrera-Viedma,1,2016,2016,ES,University of Granada,"Strategy, governance and collaboration",name_only,2013-2024
 name:villasenorgarcia_e,E. A. Villaseñor-García,1,2017,2017,MX,INFOTEC Center of Research and Innovation in Information and Communication Technologies,AI and algorithmic policy making,name_only,2013-2024
 name:virkar_s,Shefali Virkar,1,2021,2021,AT,Danube University Krems,Digital platforms and digital transformation,name_only,2013-2024
@@ -1509,10 +1507,11 @@ name:waizmann_s,Sabrina Waizmann,1,2023,2023,BE,KU Leuven,"Strategy, governance 
 name:wan_j,J. Y. C. Wan,1,2002,2002,US,"University of Maryland, College Park",Open government and open data,name_only,2000-2005
 name:wang_c,Cancan Wang,1,2016,2016,DK,Copenhagen Business School,"Strategy, governance and collaboration",name_only,2013-2024
 name:wang_y,Yang Wang,1,2016,2016,US,Syracuse University,Social media in government,name_only,2013-2024
-name:ward_w,W  Ward,1,2004,2004,US,Carnegie Mellon University,Data Science and predictive analytics in government,name_only,2000-2005
+name:ward_w,W. Ward,1,2004,2004,US,University of Colorado,Data Science and predictive analytics in government,openalex,2000-2005
 name:watson_d,David Watson,2,2008,2009,US,Rensselaer Polytechnic Institute,e-Participation,name_only,2006-2012
 name:weerakkody_v,Vishanth Weerakkody,1,2015,2015,GB,Brunel University,"Strategy, governance and collaboration",name_only,2013-2024
 name:weyerer_j,J. C. Weyerer,1,2019,2019,DE,German University of Administrative Sciences Speyer,AI and algorithmic policy making,name_only,2013-2024
+name:whalen_travis,Travis Whalen,1,2011,2011,US,Virginia Tech,Social media in government,openalex,2006-2012
 name:wheeler_m,Michael Wheeler,1,2001,2001,US,Pennsylvania State University,Data Science and predictive analytics in government,name_only,2000-2005
 name:williams_m,Michael Williams,1,2018,2018,US,California Polytechnic State University,Data Science and predictive analytics in government,name_only,2013-2024
 name:wilson_n,N. Wilson,1,2016,2016,US,Essex County College,Data Science and predictive analytics in government,name_only,2013-2024
@@ -1525,6 +1524,7 @@ name:yu_h,Hang Yu,1,2011,2011,US,Stanford University,Data Science and predictive
 name:zakzak_l,L Zakzak,1,2019,2019,AE,Mohammed Bin Rashid School of Government,Smart cities,name_only,2013-2024
 name:zeman_l,Lee Zeman,1,2009,2009,US,The Evergreen State College,Data Science and predictive analytics in government,name_only,2006-2012
 name:zhai_j,Jun Zhai,1,2016,2016,CN,Dalian Maritime University,Open government and open data,name_only,2013-2024
+name:zhang_aidong,Aidong Zhang,1,2001,2001,US,"University at Buffalo, SUNY",Data Science and predictive analytics in government,openalex,2000-2005
 name:zhang_k,Kai Zhang,1,2023,2023,BE,KU Leuven,"Strategy, governance and collaboration",name_only,2013-2024
 name:zhang_s,Shifeng Zhang,1,2002,2002,US,University of Nebraska-Lincoln,Data Science and predictive analytics in government,name_only,2000-2005
 name:zhang_y,Yuguang Zhang,1,2002,2002,US,George Mason University,Data Science and predictive analytics in government,name_only,2000-2005
@@ -1533,6 +1533,6 @@ name:zhao_x,Xuejiao Zhao,1,2016,2016,CN,Tsinghua University,Digital platforms an
 name:zheleva_m,Mariya Zheleva,1,2019,2019,US,"University at Albany, State University of New York",Emergency management,name_only,2013-2024
 name:zheng_y,Y. Zheng,1,2016,2016,CN,Sun Yat-sen University,"Strategy, governance and collaboration",name_only,2013-2024
 name:zhu_h,Haining Zhu,1,2018,2018,US,Pennsylvania State University,e-Participation,name_only,2013-2024
-name:zhu_l,L. Zhu,1,2001,2001,US,"University at Buffalo, SUNY",Data Science and predictive analytics in government,name_only,2000-2005
+name:zhu_l,L. Zhu,1,2001,2001,US,"University at Buffalo, SUNY",Data Science and predictive analytics in government,openalex,2000-2005
 name:ziniel_c,Curt Ziniel,1,2007,2007,US,"University of California, Riverside",Social media in government,name_only,2006-2012
 name:zins_a,Alexandra Zins,1,2023,2023,BE,KU Leuven,"Strategy, governance and collaboration",name_only,2013-2024

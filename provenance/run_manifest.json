@@ -1,9 +1,12 @@
 {
- "run_started": "2026-12-17T12:58:14",
- "run_finished": "2026-12-17T13:00:19",
+ "run_started": "2026-12-17T15:10:02",
+ "run_finished": "2026-12-17T15:12:19",
  "refresh_api": false,
- "api_cache_responses": 839,
- "fetched_live_not_in_cache": [],
+ "api_cache_responses": 841,
+ "fetched_live_not_in_cache": [
+  "https://api.crossref.org/works/10.1145/2757401.2757405?",
+  "https://api.ror.org/v2/organizations?affiliation=EAESP-FGV%2C+SP%2C+Brazil"
+ ],
  "packages": {
   "pandas": "2.2.3",
   "numpy": "2.4.6",
@@ -31,6 +34,484 @@
   },
   "institution_spellings": {
    "Universidade Estadual de Campinas (UNICAMP)": "Universidade Estadual de Campinas (Unicamp)"
+  },
+  "author_name_fixes": {
+   "529 A5030778501": [
+    "Rodrigo Michel De Moraes",
+    "the paper and Crossref (DOI 10.1145/3598469.3598560) list Rodrigo Michel De Moraes, FGV EAESP; OpenAlex profile A5030778501 mixes several people named Moraes and shows Raquel Gabrielle Silva Costa De Moraes"
+   ],
+   "368 A5090531506": [
+    "Dae-Eun Kim",
+    "the paper lists Dae-Eun Kim (Seoul National University, ORCID 0000-0002-6913-6470); OpenAlex shows \"D. Kim\", which Step 10 had merged with Dongwook Kim (2017), a different person"
+   ],
+   "803 A5072750694": [
+    "Shuai Zhang",
+    "the paper lists Shuai Zhang (ORCID 0009-0008-3049-1353); OpenAlex shows Songyouyi Zhang, another person"
+   ],
+   "109 A5113929748": [
+    "K. P. Choi",
+    "the paper lists K. P. Choi; OpenAlex shows Kyongwon Choi"
+   ],
+   "114 A5100353573": [
+    "Hsinchun Chen",
+    "the COPLINK paper is by Hsinchun Chen (University of Arizona); OpenAlex shows Hao Chen"
+   ],
+   "114 A5066969389": [
+    "Homa Atabakhsh",
+    "OpenAlex shows \"Homa Atabakhsh A\""
+   ],
+   "111 A5066969389": [
+    "Homa Atabakhsh",
+    "OpenAlex shows \"Homa Atabakhsh A\""
+   ],
+   "114 A5110589602": [
+    "Sibao Fu",
+    "the paper lists Sibao Fu; OpenAlex shows Shengqiang Fu"
+   ],
+   "134 A5109366387": [
+    "W. C. Cheng",
+    "the paper lists W. C. Cheng; OpenAlex shows Wei-Han Cheng"
+   ],
+   "188 de Oliveira Leonardo Ferreira": [
+    "Leonardo Ferreira de Oliveira",
+    "surname and given names were swapped in the lookup"
+   ],
+   "188 Junior Carlos Denner dos Santos": [
+    "Carlos Denner dos Santos J\u00fanior",
+    "surname and given names were swapped in the lookup"
+   ],
+   "502 B. Mikhail": [
+    "Mikhail Bundin",
+    "surname and given name were swapped in the lookup (Crossref: Bundin, Mikhail)"
+   ],
+   "502 M. Aleksei": [
+    "Aleksei Martynov",
+    "surname and given name were swapped in the lookup (Crossref: Martynov, Aleksei)"
+   ],
+   "740 I. P. Velez": [
+    "Iv\u00e1n P. V\u00e9lez-Ram\u00edrez",
+    "full name from the UPRM thesis the lookup used"
+   ],
+   "740 B. Velez": [
+    "Bienvenido V\u00e9lez-Rivera",
+    "full name from the UPRM thesis the lookup used"
+   ]
+  },
+  "author_list_fixes": {
+   "59": {
+    "doi": "10.1145/2479724.2479730",
+    "why": "OpenAlex matched the 2014 Information Polity article (5 authors); the dg.o 2013 paper (Crossref, ACM) is by Bertot and Choi",
+    "authors": [
+     [
+      "John Carlo Bertot",
+      "University of Maryland, College Park",
+      "US",
+      null
+     ],
+     [
+      "Hee-Yoon Choi",
+      "Korea Institute of Science & Technology Information",
+      "KR",
+      null
+     ]
+    ]
+   },
+   "124": {
+    "doi": "",
+    "why": "OpenAlex matched the 2002 book chapter by Golubchik alone (DOI 10.1007/0-306-47374-7_6); the dg.o 2001 paper (dg.o archive, pages 108-113) is by Cheng, Chou, Golubchik, Khuller and Samet, University of Maryland",
+    "authors": [
+     [
+      "W. C. Cheng",
+      "University of Maryland, College Park",
+      "US",
+      "A5109366387"
+     ],
+     [
+      "Cheng-Fu Chou",
+      "University of Maryland, College Park",
+      "US",
+      "A5069626521"
+     ],
+     [
+      "Leana Golubchik",
+      "University of Maryland, College Park",
+      "US",
+      "A5081582862"
+     ],
+     [
+      "Samir Khuller",
+      "University of Maryland, College Park",
+      "US",
+      "A5042716179"
+     ],
+     [
+      "Hanan Samet",
+      "University of Maryland, College Park",
+      "US",
+      "A5087437068"
+     ]
+    ]
+   },
+   "350": {
+    "doi": "",
+    "why": "OpenAlex matched the 2002 book chapter with six authors (DOI 10.1007/0-306-47374-7_11); the dg.o 2001 paper (DGRL, NISS publication record) is by Karr and Sanil",
+    "authors": [
+     [
+      "Alan F. Karr",
+      "National Institute of Statistical Sciences",
+      "US",
+      null
+     ],
+     [
+      "Ashish P. Sanil",
+      "National Institute of Statistical Sciences",
+      "US",
+      null
+     ]
+    ]
+   },
+   "359": {
+    "doi": "10.1145/2479724.2479750",
+    "why": "OpenAlex matched the 2014 Information Polity article, which adds Siddarth Krishnan; the dg.o 2013 paper (Crossref, ACM) has five authors",
+    "authors": [
+     [
+      "Andrea Kavanaugh",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "Ankit Ahuja",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "Manuel A. P\u00e9rez-Qui\u00f1ones",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "John C. Tedesco",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "Kumbirai Madondo",
+      "Virginia Tech",
+      "US",
+      null
+     ]
+    ]
+   },
+   "360": {
+    "doi": "10.1145/2037556.2037574",
+    "why": "OpenAlex matched the 2012 GIQ article (8 authors, later affiliations); the dg.o 2011 paper (Crossref, ACM) adds Travis Whalen and lists Natsev and Xie at IBM Watson and Li first at Virginia Tech",
+    "authors": [
+     [
+      "Andrea Kavanaugh",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "Edward A. Fox",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "Steven D. Sheetz",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "Seungwon Yang",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "Lin Tzy Li",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "Travis Whalen",
+      "Virginia Tech",
+      "US",
+      "name:whalen_travis"
+     ],
+     [
+      "Donald J. Shoemaker",
+      "Virginia Tech",
+      "US",
+      null
+     ],
+     [
+      "Apostol Natsev",
+      "IBM Thomas J. Watson Research Center",
+      "US",
+      null
+     ],
+     [
+      "Lexing Xie",
+      "IBM Thomas J. Watson Research Center",
+      "US",
+      null
+     ]
+    ],
+    "also": [
+     [
+      "Universidade Estadual de Campinas (Unicamp)",
+      "BR"
+     ],
+     [
+      "Centre for Research and Development in Telecommunications (Brazil)",
+      "BR"
+     ]
+    ]
+   },
+   "690": {
+    "doi": null,
+    "why": "OpenAlex lists Song only; the DGRL and the dg.o 2007 proceedings (ACM ICPS 228, pages 57-65) list Sangchul Song and Joseph JaJa, University of Maryland",
+    "authors": [
+     [
+      "Sangchul Song",
+      "University of Maryland, College Park",
+      "US",
+      null
+     ],
+     [
+      "Joseph JaJa",
+      "University of Maryland, College Park",
+      "US",
+      "name:jaja_joseph"
+     ]
+    ]
+   },
+   "699": {
+    "doi": null,
+    "why": "OpenAlex lists 22 of the 24 authors in another order, so affiliations were attached to the wrong authors; the 24 authors and affiliations are from the ACM record (manual lookup log)",
+    "authors": [
+     [
+      "S.Y.W. Su",
+      "University of Florida",
+      "US",
+      null
+     ],
+     [
+      "J. Fortes",
+      "University of Florida",
+      "US",
+      "A5003181544"
+     ],
+     [
+      "T. R. Kasad",
+      "University of Florida",
+      "US",
+      null
+     ],
+     [
+      "M. Patil",
+      "University of Florida",
+      "US",
+      null
+     ],
+     [
+      "A. Matsunaga",
+      "University of Florida",
+      "US",
+      null
+     ],
+     [
+      "M. Tsugawa",
+      "University of Florida",
+      "US",
+      null
+     ],
+     [
+      "V. Cavalli-Sforza",
+      "Carnegie Mellon University",
+      "US",
+      null
+     ],
+     [
+      "Jaime Carbonell",
+      "Carnegie Mellon University",
+      "US",
+      null
+     ],
+     [
+      "Peter Jansen",
+      "Carnegie Mellon University",
+      "US",
+      null
+     ],
+     [
+      "W. Ward",
+      "University of Colorado",
+      "US",
+      null
+     ],
+     [
+      "R. Cole",
+      "University of Colorado",
+      "US",
+      null
+     ],
+     [
+      "D. Towsley",
+      "University of Massachusetts",
+      "US",
+      null
+     ],
+     [
+      "W. Chen",
+      "University of Massachusetts",
+      "US",
+      null
+     ],
+     [
+      "Annie I. Ant\u00f3n",
+      "North Carolina State University",
+      "US",
+      null
+     ],
+     [
+      "Qingfeng He",
+      "North Carolina State University",
+      "US",
+      null
+     ],
+     [
+      "C. McSweeney",
+      "University of Belize",
+      "BZ",
+      null
+     ],
+     [
+      "L. de Brens",
+      "Pontificia Universidad Cat\u00f3lica Madre y Maestra",
+      "DO",
+      null
+     ],
+     [
+      "J. Ventura",
+      "Pontificia Universidad Cat\u00f3lica Madre y Maestra",
+      "DO",
+      null
+     ],
+     [
+      "P. Taveras",
+      "Pontificia Universidad Cat\u00f3lica Madre y Maestra",
+      "DO",
+      null
+     ],
+     [
+      "R. Connolly",
+      "Organization of American States",
+      "US",
+      null
+     ],
+     [
+      "C. Ortega",
+      "Organization of American States",
+      "US",
+      null
+     ],
+     [
+      "B. Pi\u00f1eres",
+      "Organization of American States",
+      "US",
+      null
+     ],
+     [
+      "O. Brooks",
+      "National Drug Abuse Control Council, Belize",
+      "BZ",
+      null
+     ],
+     [
+      "M. Herrera",
+      "National Drug Council, Dominican Republic",
+      "DO",
+      "name:herrera_m"
+     ]
+    ]
+   },
+   "772": {
+    "doi": "10.1145/2479724.2479752",
+    "why": "OpenAlex matched the 2014 GIQ article, which lists the authors in another order; the dg.o 2013 paper (Crossref, ACM) lists Williams first",
+    "authors": [
+     [
+      "Christine B. Williams",
+      "Bentley University",
+      "US",
+      null
+     ],
+     [
+      "Girish J. \u201cJeff\u201d Gulati",
+      "Bentley University",
+      "US",
+      null
+     ],
+     [
+      "David J. Yates",
+      "Bentley University",
+      "US",
+      null
+     ]
+    ]
+   },
+   "804": {
+    "doi": null,
+    "why": "the DGRL citation \"ZhangAidong and L. Zhu\" lost Aidong Zhang; both authors are in the manual lookup log (University at Buffalo)",
+    "authors": [
+     [
+      "Aidong Zhang",
+      "University at Buffalo, SUNY",
+      "US",
+      "name:zhang_aidong"
+     ],
+     [
+      "L. Zhu",
+      "University at Buffalo, SUNY",
+      "US",
+      "name:zhu_l"
+     ]
+    ]
+   }
+  },
+  "doi_fixes": {
+   "60": [
+    "10.1145/2307729.2307750",
+    "OpenAlex matched the 2013 Information Polity article; same authors"
+   ],
+   "106": [
+    "10.1145/2912160.2912173",
+    "OpenAlex matched the 2017 GIQ article; same authors"
+   ],
+   "146": [
+    "10.1145/2757401.2757405",
+    "OpenAlex matched the 2016 Information Polity article; same authors"
+   ],
+   "292": [
+    "10.1145/2037556.2037597",
+    "OpenAlex matched the 2012 Information Polity article; same authors"
+   ],
+   "223": [
+    "",
+    "OpenAlex matched the 2002 Journal of Visual Languages and Computing article; the dg.o 2000 paper has no DOI"
+   ],
+   "335": [
+    "",
+    "OpenAlex matched the 2009 GIQ article; the dg.o 2008 paper has no DOI"
+   ]
   },
   "wrong_institutions": {
    "808 I4210146271": "Jinan University, Lebanon: the paper says \"Jinan Univwrsity\", the Jinan University in China",
@@ -72,10 +553,6 @@
    [
     "Franti\u0161ek Brabec",
     "Franti\u0161sek Brabec"
-   ],
-   [
-    "Hao Chen",
-    "Hsinchun Chen"
    ]
   ],
   "manual_relinks": {
@@ -204,14 +681,14 @@
   {
    "path": "api_cache.json",
    "exists": true,
-   "md5": "9d5c5c87eaf79e3bd1bcde5fe9f668f7",
-   "bytes": 3854285
+   "md5": "2205572fed7d7fe1cc581a517b04a22e",
+   "bytes": 3874845
   },
   {
    "path": "ror_affiliation_cache.json",
    "exists": true,
-   "md5": "95c188d9b0e8a2c7bc2585a880381e17",
-   "bytes": 29063
+   "md5": "4a76a55766bb62d773032d76bb0a317a",
+   "bytes": 29094
   },
   {
    "path": "dblp/dblp_dgo_records.json",
@@ -277,23 +754,23 @@
   {
    "path": "dgrl_master.csv",
    "exists": true,
-   "md5": "14d19758dd3284d01477fe183e3c2fb1",
-   "bytes": 4550562,
+   "md5": "f6712c75d19f0aa3e9343d6e6ad170ae",
+   "bytes": 4550938,
    "rows": 811
   },
   {
    "path": "key_numbers_by_phase.csv",
    "exists": true,
-   "md5": "f9e65249eb22b9966a12a3d0af631ce5",
+   "md5": "1742fed3f468094255b86adf67d50aee",
    "bytes": 368,
    "rows": 3
   },
   {
    "path": "authorships_stage1.csv",
    "exists": true,
-   "md5": "373b55e6ac0529ce8b17a00ab23c2417",
-   "bytes": 249478,
-   "rows": 2163
+   "md5": "3e3e7a86069badb54d04b078eb4d18cd",
+   "bytes": 251344,
+   "rows": 2164
   },
   {
    "path": "dblp_author_matches.csv",
@@ -305,37 +782,37 @@
   {
    "path": "name_only_relinked.csv",
    "exists": true,
-   "md5": "922b57b5be33db550878aa23356c8ea0",
+   "md5": "32881c890035e593449bae68fe1a6dc6",
    "bytes": 960,
    "rows": 14
   },
   {
    "path": "authorships_raw.csv",
    "exists": true,
-   "md5": "bf79ee9443442bd47ebff52c618c9750",
-   "bytes": 323645,
-   "rows": 2525
+   "md5": "0c96e576ab875ccfb5aa39c1c4530867",
+   "bytes": 324029,
+   "rows": 2524
   },
   {
    "path": "authorships.csv",
    "exists": true,
-   "md5": "4825369a32c9278b26490f3d2c60b59e",
-   "bytes": 354615,
+   "md5": "15d5f4a071e4d87255dc82e3af531e86",
+   "bytes": 355151,
    "rows": 2524
   },
   {
    "path": "gephi/duplicate_author_decisions.csv",
    "exists": true,
-   "md5": "d493dcd2ecc4c68e70e6feabc3833fab",
-   "bytes": 7746,
-   "rows": 72
+   "md5": "211d183e4f3563478f1737cea6c6d104",
+   "bytes": 7901,
+   "rows": 73
   },
   {
    "path": "gephi/author_merges.csv",
    "exists": true,
-   "md5": "e9220ff7f815f1815560cb28f1c5da92",
-   "bytes": 426,
-   "rows": 17
+   "md5": "9e526517b6babfbfa20e62e0c9a133f8",
+   "bytes": 354,
+   "rows": 14
   },
   {
    "path": "network_missing_papers.csv",
@@ -347,170 +824,170 @@
   {
    "path": "author_location_recovery_log.csv",
    "exists": true,
-   "md5": "19a0bc32fcaeaef2836f38324e8c4ba1",
-   "bytes": 4766,
-   "rows": 190
+   "md5": "4526ec29f9a6cf3c329e51781aeb62da",
+   "bytes": 4755,
+   "rows": 189
   },
   {
    "path": "gephi/coauthorship_nodes.csv",
    "exists": true,
-   "md5": "12127db47dd68908708eb083d623a0c9",
-   "bytes": 196504,
+   "md5": "f03a9f5b15669827ef5381b4b0e0eef3",
+   "bytes": 196675,
    "rows": 1537
   },
   {
    "path": "gephi/coauthorship_edges.csv",
    "exists": true,
-   "md5": "6ae123a970af24877b1ea30065c9edea",
-   "bytes": 165791,
-   "rows": 3465
+   "md5": "ffe743a9eae46271de12a4fa10ad3187",
+   "bytes": 165503,
+   "rows": 3458
   },
   {
    "path": "gephi/coauthorship_network.gexf",
    "exists": true,
-   "md5": "4d26bedec988a276f2486435a47edf5f",
-   "bytes": 1561609
+   "md5": "f3ae32deb692c8dfba84e78ab295dd37",
+   "bytes": 1560282
   },
   {
    "path": "gephi/coauthorship_network_2000_2005.gexf",
    "exists": true,
-   "md5": "a1e633b8c03a52a1b3da7f3b3723d01c",
-   "bytes": 305836
+   "md5": "597e539f6052081c7ceed7d3917c298a",
+   "bytes": 302445
   },
   {
    "path": "gephi/coauthorship_network_2000_2012.gexf",
    "exists": true,
-   "md5": "eeb3480ac5e77b40f818a3c8d7819503",
-   "bytes": 616230
+   "md5": "54383a3052bcf728b9747c1aa85f8cca",
+   "bytes": 615905
   },
   {
    "path": "gephi/country_nodes.csv",
    "exists": true,
-   "md5": "24e788515a03deeb0de9dfd210a37d5a",
+   "md5": "df006c4c7d3d95e9095a091dc0419c1d",
    "bytes": 1428,
    "rows": 59
   },
   {
    "path": "gephi/country_edges.csv",
    "exists": true,
-   "md5": "fc274cdda2774adcedd4d58416f626da",
-   "bytes": 9078,
+   "md5": "5db3ea4f7d39ab65e52c3f3c9990f1f1",
+   "bytes": 9076,
    "rows": 182
   },
   {
    "path": "gephi/country_network.gexf",
    "exists": true,
-   "md5": "9e701f97c72733f1aeb41176ba2b876f",
-   "bytes": 54601
+   "md5": "d91272038169249ebd7c50896cec3bca",
+   "bytes": 54600
   },
   {
    "path": "gephi/institution_nodes.csv",
    "exists": true,
-   "md5": "d9341bdc7b0219322bc15b33d78b83ef",
-   "bytes": 43795,
-   "rows": 540
+   "md5": "e6a67a4e1dd77a5ca194809e78d8ed30",
+   "bytes": 43823,
+   "rows": 539
   },
   {
    "path": "gephi/institution_edges.csv",
    "exists": true,
-   "md5": "b0bd7103bbcf1ea30a7f596b3d95140a",
-   "bytes": 87601,
-   "rows": 846
+   "md5": "e7e3c0ebd53aa5bd9fd28269202284db",
+   "bytes": 88250,
+   "rows": 850
   },
   {
    "path": "gephi/institution_network.gexf",
    "exists": true,
-   "md5": "81a939676a7c38639fce98a220771032",
-   "bytes": 428636
+   "md5": "1a4c3e9a4d06379b17423ec4d8f91ca0",
+   "bytes": 429561
   },
   {
    "path": "gephi/country_collaboration_map_2000_2005.png",
    "exists": true,
-   "md5": "cd177b4db31ed9d57a84121daa174ea9",
-   "bytes": 930377
+   "md5": "962dd664bc1de9253728d526e45946c6",
+   "bytes": 931739
   },
   {
    "path": "gephi/country_collaboration_map_2000_2012.png",
    "exists": true,
-   "md5": "92320c84665952554e50512eae71c174",
-   "bytes": 1104471
+   "md5": "524d536780e09aee8193d8661ce2c427",
+   "bytes": 1093611
   },
   {
    "path": "gephi/country_collaboration_map.png",
    "exists": true,
-   "md5": "f5579b6161027349a5a646e89eb2073a",
-   "bytes": 1757055
+   "md5": "7ac7fd3298ed8ed68dd60d20b776f9e8",
+   "bytes": 1747715
   },
   {
    "path": "gephi/country_collaboration_rankings.csv",
    "exists": true,
-   "md5": "f61115250f1906e27e5fc230e0fa77fa",
+   "md5": "6c261825d08c9bad7826a8717d4666f4",
    "bytes": 6248,
    "rows": 177
   },
   {
    "path": "gephi/country_pair_rankings.csv",
    "exists": true,
-   "md5": "906702a307ff654c5606260cc9f8b750",
-   "bytes": 6064,
-   "rows": 301
+   "md5": "e26958303ea77fc75dd3d2b4b692a063",
+   "bytes": 5984,
+   "rows": 297
   },
   {
    "path": "gephi/country_collaboration_map.html",
    "exists": true,
-   "md5": "2138b85fa5ac44a76e880ea96fb02c04",
-   "bytes": 487643
+   "md5": "d6e7849f326f476c837f645d856c6ff5",
+   "bytes": 487627
   },
   {
    "path": "figures/Figure1_all_authors.png",
    "exists": true,
-   "md5": "7150f936c99baaff15e3a1526386635e",
-   "bytes": 197652
+   "md5": "61d422764620dae5805413144010524c",
+   "bytes": 198528
   },
   {
    "path": "figures/Figure1_all_authors_data.csv",
    "exists": true,
-   "md5": "f07edf8740a729c52ebb0e441cbeeb40",
+   "md5": "9637bb8e4ffec01ecdeda58a31d1cbad",
    "bytes": 1520,
    "rows": 53
   },
   {
    "path": "figures/Figure1_all_authors_by_phase.png",
    "exists": true,
-   "md5": "50e2c6c997ae136a8f93d17033312338",
-   "bytes": 296517
+   "md5": "9cc470426a5743b593c1b5dedf69e7a5",
+   "bytes": 299552
   },
   {
    "path": "figures/Figure1_all_authors_by_phase_data.csv",
    "exists": true,
-   "md5": "1e1452b3987d92ab559c3b3012975256",
+   "md5": "c2c2fb118adbf746b9038799e7644996",
    "bytes": 2558,
    "rows": 90
   },
   {
    "path": "figures/Figure1_all_authors_by_phase_percent.png",
    "exists": true,
-   "md5": "497cf451c5788b4da6a3e1f0e6691d86",
-   "bytes": 375759
+   "md5": "c8b793f3fe726f0cfbba2320b3f85ef7",
+   "bytes": 379392
   },
   {
    "path": "figures/Figure1_all_authors_by_phase_percent_data.csv",
    "exists": true,
-   "md5": "1e1452b3987d92ab559c3b3012975256",
+   "md5": "c2c2fb118adbf746b9038799e7644996",
    "bytes": 2558,
    "rows": 90
   },
   {
    "path": "figures/table1_by_period.csv",
    "exists": true,
-   "md5": "feaef8720fbdbc8adfe343d1f7142911",
+   "md5": "ac7332e431da8105affa073e433ea17f",
    "bytes": 166,
    "rows": 5
   },
   {
    "path": "figures/papers_per_author_by_period.csv",
    "exists": true,
-   "md5": "7df9a2ff27f99ff68c38d36c38798456",
+   "md5": "ae4ecda7269a7a8dc9aea595adbbc94d",
    "bytes": 419,
    "rows": 8
   }
@@ -522,7 +999,7 @@
   "papers_in_coauthor_network": 811,
   "papers_with_author_level_location": 811,
   "authors": 1537,
-  "coauthor_links": 3465,
+  "coauthor_links": 3458,
   "largest_connected_group": 405,
   "papers_moved_topic_k10": 12
  }

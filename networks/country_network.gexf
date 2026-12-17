@@ -45,8 +45,8 @@
       </node>
       <node id="AU" label="AU">
         <attvalues>
-          <attvalue for="0" value="19" />
-          <attvalue for="1" value="18" />
+          <attvalue for="0" value="18" />
+          <attvalue for="1" value="17" />
           <attvalue for="2" value="2004" />
           <attvalue for="3" value="Oceania" />
           <attvalue for="4" value="11" />
@@ -72,8 +72,8 @@
       </node>
       <node id="BR" label="BR">
         <attvalues>
-          <attvalue for="0" value="77" />
-          <attvalue for="1" value="154" />
+          <attvalue for="0" value="76" />
+          <attvalue for="1" value="153" />
           <attvalue for="2" value="2000" />
           <attvalue for="3" value="Latin America" />
           <attvalue for="4" value="72" />
@@ -82,10 +82,10 @@
       <node id="BZ" label="BZ">
         <attvalues>
           <attvalue for="0" value="1" />
-          <attvalue for="1" value="1" />
+          <attvalue for="1" value="2" />
           <attvalue for="2" value="2004" />
           <attvalue for="3" value="Latin America" />
-          <attvalue for="4" value="0" />
+          <attvalue for="4" value="1" />
         </attvalues>
       </node>
       <node id="CA" label="CA">
@@ -118,7 +118,7 @@
       <node id="CN" label="CN">
         <attvalues>
           <attvalue for="0" value="29" />
-          <attvalue for="1" value="50" />
+          <attvalue for="1" value="51" />
           <attvalue for="2" value="2014" />
           <attvalue for="3" value="Asia" />
           <attvalue for="4" value="17" />
@@ -307,7 +307,7 @@
       <node id="KR" label="KR">
         <attvalues>
           <attvalue for="0" value="32" />
-          <attvalue for="1" value="47" />
+          <attvalue for="1" value="48" />
           <attvalue for="2" value="2004" />
           <attvalue for="3" value="Asia" />
           <attvalue for="4" value="23" />
@@ -388,7 +388,7 @@
       <node id="PK" label="PK">
         <attvalues>
           <attvalue for="0" value="10" />
-          <attvalue for="1" value="16" />
+          <attvalue for="1" value="17" />
           <attvalue for="2" value="2012" />
           <attvalue for="3" value="Asia" />
           <attvalue for="4" value="6" />
@@ -523,10 +523,10 @@
       <node id="US" label="US">
         <attvalues>
           <attvalue for="0" value="332" />
-          <attvalue for="1" value="588" />
+          <attvalue for="1" value="586" />
           <attvalue for="2" value="2000" />
           <attvalue for="3" value="North America" />
-          <attvalue for="4" value="251" />
+          <attvalue for="4" value="253" />
         </attvalues>
       </node>
       <node id="UY" label="UY">
@@ -645,153 +645,153 @@
           <attvalue for="6" value="2018" />
         </attvalues>
       </edge>
-      <edge source="AU" target="BR" id="16" weight="1">
-        <attvalues>
-          <attvalue for="5" value="1" />
-          <attvalue for="6" value="2011" />
-        </attvalues>
-      </edge>
-      <edge source="AU" target="IE" id="17" weight="1">
+      <edge source="AU" target="IE" id="16" weight="1">
         <attvalues>
           <attvalue for="5" value="1" />
           <attvalue for="6" value="2018" />
         </attvalues>
       </edge>
-      <edge source="AU" target="MX" id="18" weight="2">
+      <edge source="AU" target="MX" id="17" weight="2">
         <attvalues>
           <attvalue for="5" value="2" />
           <attvalue for="6" value="2017" />
         </attvalues>
       </edge>
-      <edge source="AU" target="PK" id="19" weight="1">
+      <edge source="AU" target="PK" id="18" weight="1">
         <attvalues>
-          <attvalue for="5" value="3" />
+          <attvalue for="5" value="4" />
           <attvalue for="6" value="2016" />
         </attvalues>
       </edge>
-      <edge source="AU" target="US" id="20" weight="14">
+      <edge source="AU" target="US" id="19" weight="13">
         <attvalues>
-          <attvalue for="5" value="28" />
+          <attvalue for="5" value="22" />
           <attvalue for="6" value="2004" />
         </attvalues>
       </edge>
-      <edge source="BE" target="BE" id="21" weight="8">
+      <edge source="BE" target="BE" id="20" weight="8">
         <attvalues>
           <attvalue for="5" value="28" />
           <attvalue for="6" value="2015" />
         </attvalues>
       </edge>
-      <edge source="BE" target="CN" id="22" weight="1">
+      <edge source="BE" target="CN" id="21" weight="1">
         <attvalues>
           <attvalue for="5" value="3" />
           <attvalue for="6" value="2023" />
         </attvalues>
       </edge>
-      <edge source="BE" target="DE" id="23" weight="2">
+      <edge source="BE" target="DE" id="22" weight="2">
         <attvalues>
           <attvalue for="5" value="4" />
           <attvalue for="6" value="2017" />
         </attvalues>
       </edge>
-      <edge source="BE" target="EE" id="24" weight="1">
+      <edge source="BE" target="EE" id="23" weight="1">
         <attvalues>
           <attvalue for="5" value="4" />
           <attvalue for="6" value="2022" />
         </attvalues>
       </edge>
-      <edge source="BE" target="ES" id="25" weight="1">
+      <edge source="BE" target="ES" id="24" weight="1">
         <attvalues>
           <attvalue for="5" value="1" />
           <attvalue for="6" value="2022" />
         </attvalues>
       </edge>
-      <edge source="BE" target="FR" id="26" weight="1">
+      <edge source="BE" target="FR" id="25" weight="1">
         <attvalues>
           <attvalue for="5" value="2" />
           <attvalue for="6" value="2023" />
         </attvalues>
       </edge>
-      <edge source="BE" target="IE" id="27" weight="1">
+      <edge source="BE" target="IE" id="26" weight="1">
         <attvalues>
           <attvalue for="5" value="3" />
           <attvalue for="6" value="2017" />
         </attvalues>
       </edge>
-      <edge source="BE" target="LU" id="28" weight="2">
+      <edge source="BE" target="LU" id="27" weight="2">
         <attvalues>
           <attvalue for="5" value="9" />
           <attvalue for="6" value="2023" />
         </attvalues>
       </edge>
-      <edge source="BE" target="NL" id="29" weight="2">
+      <edge source="BE" target="NL" id="28" weight="2">
         <attvalues>
           <attvalue for="5" value="13" />
           <attvalue for="6" value="2023" />
         </attvalues>
       </edge>
-      <edge source="BE" target="SE" id="30" weight="1">
+      <edge source="BE" target="SE" id="29" weight="1">
         <attvalues>
           <attvalue for="5" value="3" />
           <attvalue for="6" value="2022" />
         </attvalues>
       </edge>
-      <edge source="BN" target="BN" id="31" weight="1">
+      <edge source="BN" target="BN" id="30" weight="1">
         <attvalues>
           <attvalue for="5" value="1" />
           <attvalue for="6" value="2016" />
         </attvalues>
       </edge>
-      <edge source="BN" target="SG" id="32" weight="1">
+      <edge source="BN" target="SG" id="31" weight="1">
         <attvalues>
           <attvalue for="5" value="2" />
           <attvalue for="6" value="2016" />
         </attvalues>
       </edge>
-      <edge source="BR" target="BR" id="33" weight="72">
+      <edge source="BR" target="BR" id="32" weight="72">
         <attvalues>
           <attvalue for="5" value="423" />
           <attvalue for="6" value="2008" />
         </attvalues>
       </edge>
-      <edge source="BR" target="CA" id="34" weight="1">
+      <edge source="BR" target="CA" id="33" weight="1">
         <attvalues>
           <attvalue for="5" value="2" />
           <attvalue for="6" value="2017" />
         </attvalues>
       </edge>
-      <edge source="BR" target="DK" id="35" weight="2">
+      <edge source="BR" target="DK" id="34" weight="2">
         <attvalues>
           <attvalue for="5" value="3" />
           <attvalue for="6" value="2017" />
         </attvalues>
       </edge>
-      <edge source="BR" target="NL" id="36" weight="4">
+      <edge source="BR" target="NL" id="35" weight="4">
         <attvalues>
           <attvalue for="5" value="12" />
           <attvalue for="6" value="2017" />
         </attvalues>
       </edge>
-      <edge source="BR" target="PT" id="37" weight="2">
+      <edge source="BR" target="PT" id="36" weight="2">
         <attvalues>
           <attvalue for="5" value="4" />
           <attvalue for="6" value="2009" />
         </attvalues>
       </edge>
-      <edge source="BR" target="US" id="38" weight="5">
+      <edge source="BR" target="US" id="37" weight="4">
         <attvalues>
-          <attvalue for="5" value="15" />
+          <attvalue for="5" value="9" />
           <attvalue for="6" value="2000" />
+        </attvalues>
+      </edge>
+      <edge source="BZ" target="BZ" id="38" weight="1">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2004" />
         </attvalues>
       </edge>
       <edge source="BZ" target="DO" id="39" weight="1">
         <attvalues>
-          <attvalue for="5" value="4" />
+          <attvalue for="5" value="8" />
           <attvalue for="6" value="2004" />
         </attvalues>
       </edge>
       <edge source="BZ" target="US" id="40" weight="1">
         <attvalues>
-          <attvalue for="5" value="19" />
+          <attvalue for="5" value="36" />
           <attvalue for="6" value="2004" />
         </attvalues>
       </edge>
@@ -1037,7 +1037,7 @@
       </edge>
       <edge source="DO" target="US" id="81" weight="1">
         <attvalues>
-          <attvalue for="5" value="76" />
+          <attvalue for="5" value="72" />
           <attvalue for="6" value="2004" />
         </attvalues>
       </edge>
@@ -1403,7 +1403,7 @@
       </edge>
       <edge source="KR" target="US" id="142" weight="7">
         <attvalues>
-          <attvalue for="5" value="19" />
+          <attvalue for="5" value="16" />
           <attvalue for="6" value="2004" />
         </attvalues>
       </edge>
@@ -1505,7 +1505,7 @@
       </edge>
       <edge source="PK" target="PK" id="159" weight="6">
         <attvalues>
-          <attvalue for="5" value="21" />
+          <attvalue for="5" value="24" />
           <attvalue for="6" value="2012" />
         </attvalues>
       </edge>
@@ -1629,9 +1629,9 @@
           <attvalue for="6" value="2019" />
         </attvalues>
       </edge>
-      <edge source="US" target="US" id="180" weight="251">
+      <edge source="US" target="US" id="180" weight="253">
         <attvalues>
-          <attvalue for="5" value="1744" />
+          <attvalue for="5" value="1734" />
           <attvalue for="6" value="2000" />
         </attvalues>
       </edge>

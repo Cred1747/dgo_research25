@@ -15,11 +15,10 @@ AT,LV,1,1,2023,2023,0.0,0.0,1.0,False,Undirected
 AT,PL,1,1,2023,2023,0.0,0.0,1.0,False,Undirected
 AU,AU,13,11,2004,2024,2.0,1.0,8.0,True,Undirected
 AU,BE,4,1,2018,2018,0.0,0.0,1.0,False,Undirected
-AU,BR,1,1,2011,2011,0.0,1.0,0.0,False,Undirected
 AU,IE,1,1,2018,2018,0.0,0.0,1.0,False,Undirected
 AU,MX,2,2,2017,2018,0.0,0.0,2.0,False,Undirected
-AU,PK,3,1,2016,2016,0.0,0.0,1.0,False,Undirected
-AU,US,28,14,2004,2024,2.0,2.0,10.0,False,Undirected
+AU,PK,4,1,2016,2016,0.0,0.0,1.0,False,Undirected
+AU,US,22,13,2004,2024,2.0,1.0,10.0,False,Undirected
 BE,BE,28,8,2015,2024,0.0,0.0,8.0,True,Undirected
 BE,CN,3,1,2023,2023,0.0,0.0,1.0,False,Undirected
 BE,DE,4,2,2017,2022,0.0,0.0,2.0,False,Undirected
@@ -37,9 +36,10 @@ BR,CA,2,1,2017,2017,0.0,0.0,1.0,False,Undirected
 BR,DK,3,2,2017,2018,0.0,0.0,2.0,False,Undirected
 BR,NL,12,4,2017,2024,0.0,0.0,4.0,False,Undirected
 BR,PT,4,2,2009,2023,0.0,1.0,1.0,False,Undirected
-BR,US,15,5,2000,2022,1.0,1.0,3.0,False,Undirected
-BZ,DO,4,1,2004,2004,1.0,0.0,0.0,False,Undirected
-BZ,US,19,1,2004,2004,1.0,0.0,0.0,False,Undirected
+BR,US,9,4,2000,2022,1.0,0.0,3.0,False,Undirected
+BZ,BZ,1,1,2004,2004,1.0,0.0,0.0,True,Undirected
+BZ,DO,8,1,2004,2004,1.0,0.0,0.0,False,Undirected
+BZ,US,36,1,2004,2004,1.0,0.0,0.0,False,Undirected
 CA,CA,19,8,2008,2019,0.0,2.0,6.0,True,Undirected
 CA,IE,2,1,2019,2019,0.0,0.0,1.0,False,Undirected
 CA,TN,2,1,2013,2013,0.0,0.0,1.0,False,Undirected
@@ -80,7 +80,7 @@ DK,PT,1,1,2020,2020,0.0,0.0,1.0,False,Undirected
 DK,SE,1,1,2022,2022,0.0,0.0,1.0,False,Undirected
 DK,US,3,2,2009,2021,0.0,1.0,1.0,False,Undirected
 DO,DO,6,1,2004,2004,1.0,0.0,0.0,True,Undirected
-DO,US,76,1,2004,2004,1.0,0.0,0.0,False,Undirected
+DO,US,72,1,2004,2004,1.0,0.0,0.0,False,Undirected
 EE,EE,31,10,2018,2024,0.0,0.0,10.0,True,Undirected
 EE,ES,4,1,2022,2022,0.0,0.0,1.0,False,Undirected
 EE,GR,2,1,2023,2023,0.0,0.0,1.0,False,Undirected
@@ -141,7 +141,7 @@ JP,JP,15,3,2024,2024,0.0,0.0,3.0,True,Undirected
 JP,NO,1,1,2016,2016,0.0,0.0,1.0,False,Undirected
 KR,KR,60,23,2013,2024,0.0,0.0,23.0,True,Undirected
 KR,PT,1,1,2024,2024,0.0,0.0,1.0,False,Undirected
-KR,US,19,7,2004,2019,1.0,1.0,5.0,False,Undirected
+KR,US,16,7,2004,2019,1.0,1.0,5.0,False,Undirected
 LU,LU,10,4,2016,2024,0.0,0.0,4.0,True,Undirected
 MO,MO,20,7,2009,2014,0.0,5.0,2.0,True,Undirected
 MO,SA,2,1,2014,2014,0.0,0.0,1.0,False,Undirected
@@ -158,7 +158,7 @@ NL,US,4,1,2019,2019,0.0,0.0,1.0,False,Undirected
 NO,NO,7,2,2018,2018,0.0,0.0,2.0,True,Undirected
 NO,SE,11,4,2022,2023,0.0,0.0,4.0,False,Undirected
 NZ,NZ,6,1,2024,2024,0.0,0.0,1.0,True,Undirected
-PK,PK,21,6,2012,2020,0.0,2.0,4.0,True,Undirected
+PK,PK,24,6,2012,2020,0.0,2.0,4.0,True,Undirected
 PK,US,37,6,2012,2019,0.0,1.0,5.0,False,Undirected
 PL,PL,1,1,2024,2024,0.0,0.0,1.0,True,Undirected
 PL,UA,6,1,2024,2024,0.0,0.0,1.0,False,Undirected
@@ -179,5 +179,5 @@ TW,TW,41,9,2020,2024,0.0,0.0,9.0,True,Undirected
 TW,US,7,3,2024,2024,0.0,0.0,3.0,False,Undirected
 UA,UA,3,1,2024,2024,0.0,0.0,1.0,True,Undirected
 UG,UG,1,1,2019,2019,0.0,0.0,1.0,True,Undirected
-US,US,1744,251,2000,2024,62.0,86.0,103.0,True,Undirected
+US,US,1734,253,2000,2024,64.0,87.0,102.0,True,Undirected
 ZA,ZA,3,1,2019,2019,0.0,0.0,1.0,True,Undirected

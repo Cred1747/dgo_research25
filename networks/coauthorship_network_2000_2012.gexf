@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-12-16">
+  <meta lastmodifieddate="2026-12-17">
     <creator>NetworkX 3.7</creator>
   </meta>
   <graph defaultedgetype="undirected" mode="static" name="">
@@ -445,7 +445,7 @@
           <attvalue for="1" value="2008" />
           <attvalue for="2" value="2009" />
           <attvalue for="3" value="BR" />
-          <attvalue for="4" value="Universidade Estadual de Campinas (UNICAMP)" />
+          <attvalue for="4" value="Universidade Estadual de Campinas (Unicamp)" />
           <attvalue for="5" value="Data Science and predictive analytics in government" />
           <attvalue for="6" value="2006-2012" />
           <attvalue for="7" value="openalex" />
@@ -1921,7 +1921,7 @@
           <attvalue for="1" value="2011" />
           <attvalue for="2" value="2011" />
           <attvalue for="3" value="BR" />
-          <attvalue for="4" value="Universidade Estadual de Campinas (UNICAMP)" />
+          <attvalue for="4" value="Universidade Estadual de Campinas (Unicamp)" />
           <attvalue for="5" value="Social media in government" />
           <attvalue for="6" value="2006-2012" />
           <attvalue for="7" value="openalex" />
@@ -5305,7 +5305,7 @@
           <attvalue for="1" value="2008" />
           <attvalue for="2" value="2009" />
           <attvalue for="3" value="BR" />
-          <attvalue for="4" value="Universidade Estadual de Campinas (UNICAMP)" />
+          <attvalue for="4" value="Universidade Estadual de Campinas (Unicamp)" />
           <attvalue for="5" value="Data Science and predictive analytics in government" />
           <attvalue for="6" value="2006-2012" />
           <attvalue for="7" value="name_only" />

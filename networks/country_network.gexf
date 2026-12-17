@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-12-16">
+  <meta lastmodifieddate="2026-12-17">
     <creator>NetworkX 3.7</creator>
   </meta>
   <graph defaultedgetype="undirected" mode="static" name="">
@@ -333,11 +333,11 @@
       </node>
       <node id="MO" label="MO">
         <attvalues>
-          <attvalue for="0" value="8" />
+          <attvalue for="0" value="7" />
           <attvalue for="1" value="5" />
           <attvalue for="2" value="2009" />
           <attvalue for="3" value="Asia" />
-          <attvalue for="4" value="8" />
+          <attvalue for="4" value="7" />
         </attvalues>
       </node>
       <node id="MX" label="MX">
@@ -1413,9 +1413,9 @@
           <attvalue for="6" value="2016" />
         </attvalues>
       </edge>
-      <edge source="MO" target="MO" id="144" weight="8">
+      <edge source="MO" target="MO" id="144" weight="7">
         <attvalues>
-          <attvalue for="5" value="23" />
+          <attvalue for="5" value="20" />
           <attvalue for="6" value="2009" />
         </attvalues>
       </edge>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-12-16">
+  <meta lastmodifieddate="2026-12-17">
     <creator>NetworkX 3.7</creator>
   </meta>
   <graph defaultedgetype="undirected" mode="static" name="">
@@ -1441,7 +1441,7 @@
           <attvalue for="1" value="2008" />
           <attvalue for="2" value="2009" />
           <attvalue for="3" value="BR" />
-          <attvalue for="4" value="Universidade Estadual de Campinas (UNICAMP)" />
+          <attvalue for="4" value="Universidade Estadual de Campinas (Unicamp)" />
           <attvalue for="5" value="Data Science and predictive analytics in government" />
           <attvalue for="6" value="2006-2012" />
           <attvalue for="7" value="openalex" />
@@ -2265,7 +2265,7 @@
       </node>
       <node id="A5019223270" label="Elsa Estévez">
         <attvalues>
-          <attvalue for="0" value="10" />
+          <attvalue for="0" value="9" />
           <attvalue for="1" value="2009" />
           <attvalue for="2" value="2019" />
           <attvalue for="3" value="MO" />
@@ -5773,7 +5773,7 @@
           <attvalue for="1" value="2011" />
           <attvalue for="2" value="2011" />
           <attvalue for="3" value="BR" />
-          <attvalue for="4" value="Universidade Estadual de Campinas (UNICAMP)" />
+          <attvalue for="4" value="Universidade Estadual de Campinas (Unicamp)" />
           <attvalue for="5" value="Social media in government" />
           <attvalue for="6" value="2006-2012" />
           <attvalue for="7" value="openalex" />
@@ -8097,7 +8097,7 @@
       </node>
       <node id="A5062318046" label="Tomasz Janowski">
         <attvalues>
-          <attvalue for="0" value="9" />
+          <attvalue for="0" value="8" />
           <attvalue for="1" value="2009" />
           <attvalue for="2" value="2019" />
           <attvalue for="3" value="MO" />
@@ -9549,7 +9549,7 @@
       </node>
       <node id="A5072879151" label="Zamira Dzhusupova">
         <attvalues>
-          <attvalue for="0" value="3" />
+          <attvalue for="0" value="2" />
           <attvalue for="1" value="2012" />
           <attvalue for="2" value="2013" />
           <attvalue for="3" value="MO" />
@@ -9973,7 +9973,7 @@
           <attvalue for="1" value="2021" />
           <attvalue for="2" value="2022" />
           <attvalue for="3" value="BR" />
-          <attvalue for="4" value="Universidade Estadual de Campinas (UNICAMP)" />
+          <attvalue for="4" value="Universidade Estadual de Campinas (Unicamp)" />
           <attvalue for="5" value="Digital platforms and digital transformation" />
           <attvalue for="6" value="2013-2024" />
           <attvalue for="7" value="openalex" />
@@ -15385,7 +15385,7 @@
           <attvalue for="1" value="2008" />
           <attvalue for="2" value="2009" />
           <attvalue for="3" value="BR" />
-          <attvalue for="4" value="Universidade Estadual de Campinas (UNICAMP)" />
+          <attvalue for="4" value="Universidade Estadual de Campinas (Unicamp)" />
           <attvalue for="5" value="Data Science and predictive analytics in government" />
           <attvalue for="6" value="2006-2012" />
           <attvalue for="7" value="name_only" />
@@ -23685,7 +23685,7 @@
           <attvalue for="9" value="2011" />
         </attvalues>
       </edge>
-      <edge source="A5019223270" target="A5062318046" id="870" weight="7">
+      <edge source="A5019223270" target="A5062318046" id="870" weight="6">
         <attvalues>
           <attvalue for="8" value="2009" />
           <attvalue for="9" value="2018" />
@@ -23697,7 +23697,7 @@
           <attvalue for="9" value="2017" />
         </attvalues>
       </edge>
-      <edge source="A5019223270" target="A5072879151" id="872" weight="3">
+      <edge source="A5019223270" target="A5072879151" id="872" weight="2">
         <attvalues>
           <attvalue for="8" value="2012" />
           <attvalue for="9" value="2013" />
@@ -33135,7 +33135,7 @@
           <attvalue for="9" value="2018" />
         </attvalues>
       </edge>
-      <edge source="A5062318046" target="A5072879151" id="2445" weight="2">
+      <edge source="A5062318046" target="A5072879151" id="2445" weight="1">
         <attvalues>
           <attvalue for="8" value="2013" />
           <attvalue for="9" value="2013" />
